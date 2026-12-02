@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="JavaScript programuotojo teorijos egzamino treniruoklis" />
+    <title>Egzamino treniruoklis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar"><a class="brand" href="#">Egzamino klausimai <span>(Exam questions)</span></a></header>
+
+      <section id="start-view" class="hero view">
+        <div class="start-panel"><h1>30 klausimų testas <small>(30-question test)</small></h1><p>Pasirenkami ir įrašomi atsakymai (multiple-choice and written answers). Teisingi atsakymai parodomi tik testo pabaigoje (correct answers are shown only at the end).</p><button id="start-btn" class="primary-btn">Pradėti (Start)</button></div>
+      </section>
+
+      <section id="quiz-view" class="quiz-view view hidden">
+        <div class="quiz-head"><div><p class="eyebrow">Testas (Test) <span id="attempt-label"></span></p><h2>Parodyk, ką išmokai. <small>(Show what you know.)</small></h2></div><div class="progress-wrap"><span id="progress-label">1 / 30</span><div class="progress"><span id="progress-bar"></span></div></div></div>
+        <form id="quiz-form"></form>
+        <div class="quiz-actions"><button id="finish-btn" class="primary-btn" type="button">Baigti testą (Finish) <span>→</span></button><button id="restart-btn" class="text-btn" type="button">Pradėti iš naujo (Restart)</button></div>
+      </section>
+
+      <section id="result-view" class="result-view view hidden">
+        <div class="result-summary"><p class="eyebrow">Testas baigtas (Test completed)</p><h2 id="result-title">Šaunuolis! (Well done!)</h2><p id="result-subtitle"></p><div class="score-ring"><strong id="score-value">0</strong><span>/ 30</span></div><button id="new-test-btn" class="primary-btn">Naujas testas (New test) <span>↺</span></button></div>
+        <div class="review"><div class="review-head"><h3>Atsakymų peržiūra (Answer review)</h3><span id="review-count"></span></div><div id="review-list"></div></div>
+      </section>
+      <footer>Sudaryta pagal pateiktą egzamino klausimų sąrašą <span>•</span> Duomenys saugomi tik šiame įrenginyje</footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
