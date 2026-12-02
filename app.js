@@ -8,7 +8,10 @@ const $ = (selector) => document.querySelector(selector);
 const shuffle = (items) => [...items].sort(() => Math.random() - 0.5);
 const escapeHtml = (value) => String(value).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-const display = (question, field) => language === 'en' ? (question[`en${field}`] || question[field.toLowerCase()] || question[field]) : question[field];
+const display = (question, field) => {
+  const key = field.toLowerCase();
+  return language === 'en' ? (question[`en${field}`] || question[key]) : question[key];
+};
 
 function makeOptions(question) {
   return shuffle([question.a, ...shuffle(questions.filter((item) => item !== question).map((item) => item.a)).slice(0, 3)]);
