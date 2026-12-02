@@ -68,15 +68,20 @@ function renderResults() {
   $('#review-list').innerHTML = results.map((result, index) => `<article class="review-item ${result.good ? 'correct' : ''}"><span class="review-status">${result.good ? (language === 'en' ? 'CORRECT' : 'TEISINGAI') : (language === 'en' ? 'INCORRECT' : 'NETEISINGAI')}</span><div class="review-question">${index + 1}. ${escapeHtml(display(result, 'Q'))}</div><div class="review-answer">${language === 'en' ? 'Your answer' : 'Tavo atsakymas'}: <b>${escapeHtml(result.value || (language === 'en' ? 'Not answered' : 'Neatsakyta'))}</b><br />${language === 'en' ? 'Correct answer' : 'Teisingas atsakymas'}: <b>${escapeHtml(display(result, 'A'))}</b></div></article>`).join('');
 }
 
+async function translateText(text) {
+  try {
+    const response = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=lt&tl=en&dt=t&q=${encodeURIComponent(text)}`);
+    const data = await response.json();
+    const translated = Array.isArray(data?.[0]) ? data[0].map((part) => part?.[0] || '').join('') : '';
+    return translated && !/warning|available free translations|mymemory/i.test(translated) ? translated : text;
+  } catch {
+    return text;
+  }
+}
+
 async function translateCurrentPage() {
   const texts = [...new Set(test.flatMap((question) => [question.q, question.a, ...question.options]))];
-  const translated = await Promise.all(texts.map(async (text) => {
-    try {
-      const response = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=lt|en`);
-      const data = await response.json();
-      return [text, data.responseData?.translatedText || text];
-    } catch { return [text, text]; }
-  }));
+  const translated = await Promise.all(texts.map(async (text) => [text, await translateText(text)]));
   const map = Object.fromEntries(translated);
   test = test.map((question) => ({ ...question, enQ: map[question.q], enA: map[question.a], enOptions: Object.fromEntries(question.options.map((option) => [option, map[option] || option])) }));
   language = 'en';
