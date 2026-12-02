@@ -1,0 +1,3792 @@
+[
+    {
+        "q":  "Kokia kvalifikacija įgyjama baigus šią programą ir kokio LTKS lygio?",
+        "a":  "Jaunesnysis programuotojas, IV LTKS lygis.",
+        "section":  "1. Programa ir profesija",
+        "type":  "text",
+        "keywords":  [
+                         "jaunesnysis",
+                         "programuotojas",
+                         "ltks",
+                         "lygis"
+                     ]
+    },
+    {
+        "q":  "Kokia programos apimtis pirminiame ir tęstiniame mokyme?",
+        "a":  "Pirminis (P42061303, P43061303) – 60 kreditų; tęstinis (T43061306) – 50 kreditų.",
+        "section":  "1. Programa ir profesija",
+        "type":  "text",
+        "keywords":  [
+                         "pirminis",
+                         "p42061303",
+                         "p43061303",
+                         "kreditų"
+                     ]
+    },
+    {
+        "q":  "Kokie trys privalomieji kvalifikaciją sudarantys moduliai ir jų apimtys?",
+        "a":  "Informacinių sistemų projektavimas ir kūrimas – 20 kr.; Nesudėtingų duomenų bazių projektavimas ir kūrimas – 10 kr.; Programavimo aplinkos ir kūrimo proceso valdymas – 15 kr. Iš viso 45 kr.",
+        "section":  "1. Programa ir profesija",
+        "type":  "choice",
+        "keywords":  [
+                         "informacinių",
+                         "sistemų",
+                         "projektavimas",
+                         "kūrimas"
+                     ]
+    },
+    {
+        "q":  "Kokie pasirenkamieji moduliai?",
+        "a":  "Testavimu ir vartotojų elgsena pagrįsto programavimo metodikų taikymas (TDD/BDD) ir Komunikacija su serveriu naudojant GraphQL standartą (po 5 kr.).",
+        "section":  "1. Programa ir profesija",
+        "type":  "text",
+        "keywords":  [
+                         "testavimu",
+                         "vartotojų",
+                         "elgsena",
+                         "pagrįsto"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia „front-end“ programinė įranga?",
+        "a":  "Vartotojo pusės (naršyklėje, telefone, planšetėje veikianti) programinė įranga – sąsaja, su kuria tiesiogiai sąveikauja vartotojas ir kuri jungiasi prie serverių, duomenų bazių.",
+        "section":  "1. Programa ir profesija",
+        "type":  "text",
+        "keywords":  [
+                         "vartotojo",
+                         "pusės",
+                         "naršyklėje",
+                         "telefone"
+                     ]
+    },
+    {
+        "q":  "Kaip paprastai dirba jaunesnysis programuotojas?",
+        "a":  "Prižiūrimas vyresniojo specialisto, vykdo iš anksto suformuluotas užduotis, pats tikrina savo rezultatus, jo darbas tikrinamas prieš integruojant į bendrą komandos rezultatą.",
+        "section":  "1. Programa ir profesija",
+        "type":  "choice",
+        "keywords":  [
+                         "prižiūrimas",
+                         "vyresniojo",
+                         "specialisto",
+                         "vykdo"
+                     ]
+    },
+    {
+        "q":  "Kokios asmeninės savybės svarbios JavaScript programuotojui?",
+        "a":  "Kruopštumas, atsakingumas, savarankiškumas, dėmesio koncentracija.",
+        "section":  "1. Programa ir profesija",
+        "type":  "text",
+        "keywords":  [
+                         "kruopštumas",
+                         "atsakingumas",
+                         "savarankiškumas",
+                         "dėmesio"
+                     ]
+    },
+    {
+        "q":  "Kaip internetinis puslapis patenka į naršyklę?",
+        "a":  "Naršyklė per DNS suranda serverio IP, siunčia HTTP(S) užklausą, serveris grąžina HTML, o naršyklė papildomai parsisiunčia susietus CSS, JS, paveikslėlius ir atvaizduoja puslapį.",
+        "section":  "2. HTML",
+        "type":  "text",
+        "keywords":  [
+                         "naršyklė",
+                         "per",
+                         "dns",
+                         "suranda"
+                     ]
+    },
+    {
+        "q":  "Kas yra HTTP užklausa ir kokie pagrindiniai jos metodai?",
+        "a":  "Kliento prašymas serveriui gauti ar pakeisti resursą. Metodai: GET, POST, PUT, PATCH, DELETE (taip pat HEAD, OPTIONS).",
+        "section":  "2. HTML",
+        "type":  "choice",
+        "keywords":  [
+                         "kliento",
+                         "prašymas",
+                         "serveriui",
+                         "gauti"
+                     ]
+    },
+    {
+        "q":  "Kokie failai dažniausiai sudaro internetinį puslapį?",
+        "a":  "HTML (struktūra/turinys), CSS (išvaizda), JavaScript (elgsena), medijos failai (paveikslėliai, šriftai, video).",
+        "section":  "2. HTML",
+        "type":  "text",
+        "keywords":  [
+                         "html",
+                         "struktūra",
+                         "turinys",
+                         "css"
+                     ]
+    },
+    {
+        "q":  "Kokia yra pagrindinė HTML dokumento struktūra?",
+        "a":  "\u003c!DOCTYPE html\u003e, \u003chtml\u003e, jame \u003chead\u003e (meta, title, nuorodos į stilius) ir \u003cbody\u003e (matomas turinys).",
+        "section":  "2. HTML",
+        "type":  "text",
+        "keywords":  [
+                         "doctype",
+                         "html",
+                         "jame",
+                         "head"
+                     ]
+    },
+    {
+        "q":  "Kas yra HTML žymė ir kokia jos struktūra?",
+        "a":  "Elementą žyminti konstrukcija: atidaranti žymė su atributais \u003ca href=\"...\"\u003e, turinys ir uždaranti žymė \u003c/a\u003e. Yra ir tuščių (void) žymių be uždarymo, pvz., \u003cimg\u003e, \u003cbr\u003e, \u003cinput\u003e.",
+        "section":  "2. HTML",
+        "type":  "choice",
+        "keywords":  [
+                         "elementą",
+                         "žyminti",
+                         "konstrukcija",
+                         "atidaranti"
+                     ]
+    },
+    {
+        "q":  "Kas yra semantinės HTML žymės? Pateik pavyzdžių.",
+        "a":  "Žymės, kurios nusako turinio prasmę, ne išvaizdą: header, nav, main, article, section, aside, footer, figure. Gerina prieinamumą ir SEO.",
+        "section":  "2. HTML",
+        "type":  "text",
+        "keywords":  [
+                         "žymės",
+                         "kurios",
+                         "nusako",
+                         "turinio"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi blokiniai ir eilutiniai (inline) elementai?",
+        "a":  "Blokiniai (div, p, h1) užima visą plotį ir prasideda naujoje eilutėje; eilutiniai (span, a, strong) užima tik turinio plotį ir lieka eilutėje.",
+        "section":  "2. HTML",
+        "type":  "text",
+        "keywords":  [
+                         "blokiniai",
+                         "div",
+                         "užima",
+                         "visą"
+                     ]
+    },
+    {
+        "q":  "Kokios pagrindinės HTML formų žymės?",
+        "a":  "form, input, label, textarea, select, option, button, fieldset, legend.",
+        "section":  "2. HTML",
+        "type":  "choice",
+        "keywords":  [
+                         "form",
+                         "input",
+                         "label",
+                         "textarea"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia formos atributai action ir method?",
+        "a":  "action – adresas, kuriam siunčiami duomenys; method – HTTP metodas (GET – duomenys URL eilutėje, POST – užklausos kūne).",
+        "section":  "2. HTML",
+        "type":  "text",
+        "keywords":  [
+                         "action",
+                         "adresas",
+                         "kuriam",
+                         "siunčiami"
+                     ]
+    },
+    {
+        "q":  "Kodėl formos laukams reikia label?",
+        "a":  "Susieja tekstą su lauku (per for/id): prieinamumas ekrano skaitytuvams ir paspaudus tekstą fokusuojamas laukas.",
+        "section":  "2. HTML",
+        "type":  "text",
+        "keywords":  [
+                         "susieja",
+                         "tekstą",
+                         "lauku",
+                         "per"
+                     ]
+    },
+    {
+        "q":  "Kas yra CSS ir kokiais būdais jį galima prijungti?",
+        "a":  "Pakopiniai stilių šablonai (Cascading Style Sheets). Prijungimas: išorinis failas (\u003clink\u003e), vidinis (\u003cstyle\u003e), eilutinis (style=\"\" atributas).",
+        "section":  "3. CSS",
+        "type":  "choice",
+        "keywords":  [
+                         "pakopiniai",
+                         "stilių",
+                         "šablonai",
+                         "cascading"
+                     ]
+    },
+    {
+        "q":  "Kodėl stiliai vadinami kaskadiniais?",
+        "a":  "Kai elementui taikomos kelios taisyklės, galutinė parenkama pagal kaskadą: svarbą (!important), specifiškumą ir eiliškumą (vėlesnė laimi); dalis savybių paveldima iš tėvinių elementų.",
+        "section":  "3. CSS",
+        "type":  "text",
+        "keywords":  [
+                         "kai",
+                         "elementui",
+                         "taikomos",
+                         "kelios"
+                     ]
+    },
+    {
+        "q":  "Kaip skaičiuojamas selektoriaus specifiškumas?",
+        "a":  "Eilės tvarka nuo stipriausio: eilutinis stilius → ID → klasės, atributai, pseudo-klasės → elementai ir pseudo-elementai. Pvz., #id nugali .a.b.c.",
+        "section":  "3. CSS",
+        "type":  "text",
+        "keywords":  [
+                         "eilės",
+                         "tvarka",
+                         "nuo",
+                         "stipriausio"
+                     ]
+    },
+    {
+        "q":  "Kokios yra selektorių kategorijos?",
+        "a":  "Paprasti (elemento, klasės, ID, universalus *), atributų, kombinatoriai (palikuonio, vaiko \u003e, gretimo +, brolių ~), pseudo-klasės, pseudo-elementai, grupavimas (,).",
+        "section":  "3. CSS",
+        "type":  "choice",
+        "keywords":  [
+                         "paprasti",
+                         "elemento",
+                         "klasės",
+                         "universalus"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi pseudo-klasė nuo pseudo-elemento?",
+        "a":  "Pseudo-klasė nusako elemento būseną (:hover, :focus, :nth-child()); pseudo-elementas – elemento dalį ar sugeneruotą turinį (::before, ::after, ::first-line).",
+        "section":  "3. CSS",
+        "type":  "text",
+        "keywords":  [
+                         "pseudo",
+                         "klasė",
+                         "nusako",
+                         "elemento"
+                     ]
+    },
+    {
+        "q":  "Kas yra „box model“?",
+        "a":  "Kiekvienas elementas – stačiakampis: content, padding, border, margin. box-sizing: border-box į plotį įskaičiuoja padding ir border.",
+        "section":  "3. CSS",
+        "type":  "text",
+        "keywords":  [
+                         "kiekvienas",
+                         "elementas",
+                         "stačiakampis",
+                         "content"
+                     ]
+    },
+    {
+        "q":  "Kokios CSS maketų kūrimo technikos?",
+        "a":  "Normal flow, float, positioning (relative, absolute, fixed, sticky), Flexbox (vienos ašies), CSS Grid (dviejų ašių), daugiastulpelis maketas.",
+        "section":  "3. CSS",
+        "type":  "choice",
+        "keywords":  [
+                         "normal",
+                         "flow",
+                         "float",
+                         "positioning"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi Flexbox ir Grid?",
+        "a":  "Flexbox – vienmatis (eilutė arba stulpelis), patogus elementams lygiuoti; Grid – dvimatis (eilutės ir stulpeliai kartu), patogus viso puslapio maketui.",
+        "section":  "3. CSS",
+        "type":  "text",
+        "keywords":  [
+                         "flexbox",
+                         "vienmatis",
+                         "eilutė",
+                         "arba"
+                     ]
+    },
+    {
+        "q":  "Kas yra responsyvus dizainas ir kaip jis pasiekiamas?",
+        "a":  "Puslapis prisitaiko prie ekrano dydžio: media užklausos (@media), lankstūs vienetai (%, rem, vw), lankstūs paveikslėliai, viewport meta žymė.",
+        "section":  "3. CSS",
+        "type":  "text",
+        "keywords":  [
+                         "puslapis",
+                         "prisitaiko",
+                         "prie",
+                         "ekrano"
+                     ]
+    },
+    {
+        "q":  "Kas yra Bootstrap?",
+        "a":  "CSS (ir JS) karkasas su paruoštu 12 stulpelių tinkleliu, komponentais (mygtukai, navigacija, formos) ir pagalbinėmis klasėmis greitam responsyviam puslapių kūrimui.",
+        "section":  "3. CSS",
+        "type":  "choice",
+        "keywords":  [
+                         "css",
+                         "karkasas",
+                         "paruoštu",
+                         "stulpelių"
+                     ]
+    },
+    {
+        "q":  "Kokios skaičiavimo sistemos svarbiausios programavime?",
+        "a":  "Dvejetainė (2), aštuntainė (8), dešimtainė (10), šešioliktainė (16).",
+        "section":  "4. Skaičiavimo sistemos ir informacijos vienetai",
+        "type":  "text",
+        "keywords":  [
+                         "dvejetainė",
+                         "aštuntainė",
+                         "dešimtainė",
+                         "šešioliktainė"
+                     ]
+    },
+    {
+        "q":  "Kodėl kompiuteriai naudoja dvejetainę sistemą?",
+        "a":  "Skaitmeninė elektronika turi dvi stabilias būsenas (yra/nėra įtampos), kurias patogu žymėti 1 ir 0.",
+        "section":  "4. Skaičiavimo sistemos ir informacijos vienetai",
+        "type":  "text",
+        "keywords":  [
+                         "skaitmeninė",
+                         "elektronika",
+                         "turi",
+                         "dvi"
+                     ]
+    },
+    {
+        "q":  "Paversk 13 į dvejetainę sistemą.",
+        "a":  "1101 (8+4+0+1).",
+        "section":  "4. Skaičiavimo sistemos ir informacijos vienetai",
+        "type":  "choice",
+        "keywords":  [
+                         "1101"
+                     ]
+    },
+    {
+        "q":  "Paversk dvejetainį 101010 į dešimtainį.",
+        "a":  "42 (32+8+2).",
+        "section":  "4. Skaičiavimo sistemos ir informacijos vienetai",
+        "type":  "text",
+        "keywords":  [
+
+                     ]
+    },
+    {
+        "q":  "Paversk 255 į šešioliktainę sistemą.",
+        "a":  "FF (15·16 + 15).",
+        "section":  "4. Skaičiavimo sistemos ir informacijos vienetai",
+        "type":  "text",
+        "keywords":  [
+
+                     ]
+    },
+    {
+        "q":  "Kas yra bitas ir baitas?",
+        "a":  "Bitas – mažiausias informacijos vienetas (0 arba 1). Baitas – 8 bitai (256 skirtingos reikšmės).",
+        "section":  "4. Skaičiavimo sistemos ir informacijos vienetai",
+        "type":  "choice",
+        "keywords":  [
+                         "bitas",
+                         "mažiausias",
+                         "informacijos",
+                         "vienetas"
+                     ]
+    },
+    {
+        "q":  "Kiek baitų yra kilobaite (KB) ir kibibaite (KiB)?",
+        "a":  "KB = 1000 B (SI), KiB = 1024 B (dvejetainis priešdėlis). Praktikoje „1 KB = 1024 B“ dažnai vartojama neformaliai.",
+        "section":  "4. Skaičiavimo sistemos ir informacijos vienetai",
+        "type":  "text",
+        "keywords":  [
+                         "1000",
+                         "kib",
+                         "1024",
+                         "dvejetainis"
+                     ]
+    },
+    {
+        "q":  "Kaip matuojamas informacijos perdavimo greitis? Kiek laiko užtruks 100 MB failas per 100 Mbps ryšį?",
+        "a":  "Bitais per sekundę (bps, Mbps). 100 MB = 800 Mb, tad ~8 s.",
+        "section":  "4. Skaičiavimo sistemos ir informacijos vienetai",
+        "type":  "text",
+        "keywords":  [
+                         "bitais",
+                         "per",
+                         "sekundę",
+                         "bps"
+                     ]
+    },
+    {
+        "q":  "Kiek skirtingų reikšmių galima užkoduoti n bitų?",
+        "a":  "2ⁿ. Pvz., 8 bitai – 256 reikšmės.",
+        "section":  "4. Skaičiavimo sistemos ir informacijos vienetai",
+        "type":  "choice",
+        "keywords":  [
+                         "pvz",
+                         "bitai",
+                         "256",
+                         "reikšmės"
+                     ]
+    },
+    {
+        "q":  "Kokios pagrindinės Būlio algebros operacijos?",
+        "a":  "AND (ir, \u0026\u0026), OR (arba, ||), NOT (ne, !), taip pat XOR.",
+        "section":  "5. Logika, algoritmai, duomenų struktūros",
+        "type":  "text",
+        "keywords":  [
+                         "and",
+                         "arba",
+                         "not",
+                         "taip"
+                     ]
+    },
+    {
+        "q":  "Kaip skamba De Morgano taisyklės?",
+        "a":  "!(A \u0026\u0026 B) === !A || !B ir !(A || B) === !A \u0026\u0026 !B.",
+        "section":  "5. Logika, algoritmai, duomenų struktūros",
+        "type":  "text",
+        "keywords":  [
+
+                     ]
+    },
+    {
+        "q":  "Kas yra algoritmas ir kokios jo savybės?",
+        "a":  "Baigtinė aiškių žingsnių seka uždaviniui spręsti. Savybės: baigtinumas, apibrėžtumas, rezultatyvumas, masiškumas, diskretiškumas.",
+        "section":  "5. Logika, algoritmai, duomenų struktūros",
+        "type":  "choice",
+        "keywords":  [
+                         "baigtinė",
+                         "aiškių",
+                         "žingsnių",
+                         "seka"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi iteratyvus ir rekursyvus algoritmas?",
+        "a":  "Iteratyvus kartoja veiksmus ciklu; rekursyvus kviečia pats save su mažesniu uždaviniu, kol pasiekia bazinį atvejį.",
+        "section":  "5. Logika, algoritmai, duomenų struktūros",
+        "type":  "text",
+        "keywords":  [
+                         "iteratyvus",
+                         "kartoja",
+                         "veiksmus",
+                         "ciklu"
+                     ]
+    },
+    {
+        "q":  "Kas būtina kiekvienai rekursinei funkcijai?",
+        "a":  "Bazinis (sustojimo) atvejis ir rekursinis žingsnis, artėjantis prie jo. Kitaip – begalinė rekursija ir steko perpildymas.",
+        "section":  "5. Logika, algoritmai, duomenų struktūros",
+        "type":  "text",
+        "keywords":  [
+                         "bazinis",
+                         "sustojimo",
+                         "atvejis",
+                         "rekursinis"
+                     ]
+    },
+    {
+        "q":  "Kas yra dinaminis programavimas?",
+        "a":  "Uždavinio sprendimas skaidant į persidengiančius dalinius uždavinius ir išsaugant jų rezultatus (memoizacija arba lentelė), kad nereikėtų skaičiuoti pakartotinai. Pvz., Fibonačio skaičiai.",
+        "section":  "5. Logika, algoritmai, duomenų struktūros",
+        "type":  "choice",
+        "keywords":  [
+                         "uždavinio",
+                         "sprendimas",
+                         "skaidant",
+                         "persidengiančius"
+                     ]
+    },
+    {
+        "q":  "Kokias pagrindines duomenų struktūras žinai?",
+        "a":  "Masyvas, susietasis sąrašas, stekas (LIFO), eilė (FIFO), maišos lentelė (Map/objektas), medis, grafas, aibė (Set).",
+        "section":  "5. Logika, algoritmai, duomenų struktūros",
+        "type":  "text",
+        "keywords":  [
+                         "masyvas",
+                         "susietasis",
+                         "sąrašas",
+                         "stekas"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi stekas ir eilė?",
+        "a":  "Stekas – LIFO (paskutinis įėjęs pirmas išeina, push/pop); eilė – FIFO (pirmas įėjęs pirmas išeina, push/shift).",
+        "section":  "5. Logika, algoritmai, duomenų struktūros",
+        "type":  "text",
+        "keywords":  [
+                         "stekas",
+                         "lifo",
+                         "paskutinis",
+                         "įėjęs"
+                     ]
+    },
+    {
+        "q":  "Kas yra algoritmo sudėtingumas (Big O)? Pateik pavyzdžių.",
+        "a":  "Kaip auga vykdymo laikas/atmintis didėjant duomenims. O(1) – elemento gavimas pagal indeksą, O(log n) – dvejetainė paieška, O(n) – tiesinė paieška, O(n²) – burbulo rikiavimas.",
+        "section":  "5. Logika, algoritmai, duomenų struktūros",
+        "type":  "choice",
+        "keywords":  [
+                         "kaip",
+                         "auga",
+                         "vykdymo",
+                         "laikas"
+                     ]
+    },
+    {
+        "q":  "Kas yra dizaino šablonas (design pattern)?",
+        "a":  "Pakartotinai naudojamas, patikrintas dažnai pasitaikančios programavimo problemos sprendimo modelis.",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "text",
+        "keywords":  [
+                         "pakartotinai",
+                         "naudojamas",
+                         "patikrintas",
+                         "dažnai"
+                     ]
+    },
+    {
+        "q":  "Kokios trys dizaino šablonų rūšys (pagal GoF)?",
+        "a":  "Kūrimo (creational), struktūriniai (structural), elgsenos (behavioral).",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "text",
+        "keywords":  [
+                         "kūrimo",
+                         "creational",
+                         "struktūriniai",
+                         "structural"
+                     ]
+    },
+    {
+        "q":  "Pateik po pavyzdį kiekvienai rūšiai.",
+        "a":  "Kūrimo: Singleton, Factory, Builder. Struktūriniai: Adapter, Decorator, Facade, Proxy. Elgsenos: Observer, Strategy, Command, Iterator.",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "choice",
+        "keywords":  [
+                         "kūrimo",
+                         "singleton",
+                         "factory",
+                         "builder"
+                     ]
+    },
+    {
+        "q":  "Ką daro Singleton šablonas?",
+        "a":  "Užtikrina, kad klasė turėtų tik vieną egzempliorių, ir suteikia globalią prieigą prie jo.",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "text",
+        "keywords":  [
+                         "užtikrina",
+                         "kad",
+                         "klasė",
+                         "turėtų"
+                     ]
+    },
+    {
+        "q":  "Ką daro Observer šablonas? Kur jis naudojamas JavaScript?",
+        "a":  "Objektas (subjektas) praneša prenumeratoriams apie pasikeitimus. JS – DOM įvykiai (addEventListener), EventEmitter Node\u0027e.",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "text",
+        "keywords":  [
+                         "objektas",
+                         "subjektas",
+                         "praneša",
+                         "prenumeratoriams"
+                     ]
+    },
+    {
+        "q":  "Kas yra daugiasluoksnė architektūra?",
+        "a":  "Programa skaidoma į sluoksnius su atskiromis atsakomybėmis, pvz., pateikimo (UI), verslo logikos ir duomenų prieigos. Kiekvienas sluoksnis bendrauja tik su gretimu; lengviau keisti ir testuoti.",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "choice",
+        "keywords":  [
+                         "programa",
+                         "skaidoma",
+                         "sluoksnius",
+                         "atskiromis"
+                     ]
+    },
+    {
+        "q":  "Kas yra MVC ir kokia kiekvienos dalies atsakomybė?",
+        "a":  "Model – duomenys ir verslo logika; View – atvaizdavimas; Controller – priima vartotojo veiksmus, keičia modelį, parenka vaizdą.",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "text",
+        "keywords":  [
+                         "model",
+                         "duomenys",
+                         "verslo",
+                         "logika"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia SOLID?",
+        "a":  "S – vienos atsakomybės; O – atvira plėtimui, uždara keitimui; L – Liskov pakeitimo; I – sąsajų atskyrimo; D – priklausomybių inversijos.",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "text",
+        "keywords":  [
+                         "vienos",
+                         "atsakomybės",
+                         "atvira",
+                         "plėtimui"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia DRY ir Separation of Concerns?",
+        "a":  "DRY (Don\u0027t Repeat Yourself) – nekartoti tos pačios logikos, iškelti į bendrą vietą. SoC – skirtingos atsakomybės atskiriamos į skirtingas programos dalis (pvz., HTML/CSS/JS, sluoksniai).",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "choice",
+        "keywords":  [
+                         "dry",
+                         "don",
+                         "repeat",
+                         "yourself"
+                     ]
+    },
+    {
+        "q":  "Kokie funkcinio programavimo principai?",
+        "a":  "Grynosios funkcijos (be šalutinių efektų), nekintamumas (immutability), funkcijos kaip pirmos klasės reikšmės, aukštesnės eilės funkcijos (map, filter, reduce), kompozicija, deklaratyvumas.",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "text",
+        "keywords":  [
+                         "grynosios",
+                         "funkcijos",
+                         "šalutinių",
+                         "efektų"
+                     ]
+    },
+    {
+        "q":  "Kas yra gryna (pure) funkcija?",
+        "a":  "Funkcija, kuri su tais pačiais argumentais visada grąžina tą patį rezultatą ir neturi šalutinių efektų (nekeičia išorinės būsenos).",
+        "section":  "6. Dizaino šablonai, architektūra, principai",
+        "type":  "text",
+        "keywords":  [
+                         "funkcija",
+                         "kuri",
+                         "tais",
+                         "pačiais"
+                     ]
+    },
+    {
+        "q":  "Kas yra NodeJS?",
+        "a":  "JavaScript vykdymo aplinka už naršyklės ribų, paremta V8 varikliu, su neblokuojančiu įvesties/išvesties modeliu ir įvykių ciklu (event loop).",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "choice",
+        "keywords":  [
+                         "javascript",
+                         "vykdymo",
+                         "aplinka",
+                         "naršyklės"
+                     ]
+    },
+    {
+        "q":  "Kas yra NPM?",
+        "a":  "Node Package Manager – paketų tvarkyklė ir viešas paketų registras; leidžia diegti, atnaujinti ir valdyti projekto priklausomybes.",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "text",
+        "keywords":  [
+                         "node",
+                         "package",
+                         "manager",
+                         "paketų"
+                     ]
+    },
+    {
+        "q":  "Kaip sukurti naują NPM projektą?",
+        "a":  "npm init (arba npm init -y) – sukuria package.json.",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "text",
+        "keywords":  [
+                         "npm",
+                         "init",
+                         "arba",
+                         "sukuria"
+                     ]
+    },
+    {
+        "q":  "Kas yra package.json ir ką jame rasime?",
+        "a":  "Projekto konfigūracija: name, version, description, main, scripts, dependencies, devDependencies, license ir kt.",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "choice",
+        "keywords":  [
+                         "projekto",
+                         "konfigūracija",
+                         "name",
+                         "version"
+                     ]
+    },
+    {
+        "q":  "Kam skirtas package-lock.json?",
+        "a":  "Užfiksuoja tikslias visų (ir netiesioginių) priklausomybių versijas, kad visi kūrėjai ir serveriai įdiegtų identišką paketų medį.",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "text",
+        "keywords":  [
+                         "užfiksuoja",
+                         "tikslias",
+                         "visų",
+                         "netiesioginių"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi dependencies ir devDependencies?",
+        "a":  "dependencies reikalingos programai veikti (pvz., react, express); devDependencies – tik kūrimui (eslint, webpack, testavimo įrankiai). Diegiama npm install paketas ir npm install -D paketas.",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "text",
+        "keywords":  [
+                         "dependencies",
+                         "reikalingos",
+                         "programai",
+                         "veikti"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia versija ^1.4.2 ir ~1.4.2 (semver)?",
+        "a":  "MAJOR.MINOR.PATCH. ^ leidžia atnaujinti minor ir patch (\u003c2.0.0); ~ – tik patch (\u003c1.5.0).",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "choice",
+        "keywords":  [
+                         "major",
+                         "minor",
+                         "patch",
+                         "leidžia"
+                     ]
+    },
+    {
+        "q":  "Kas yra NPM scripts ir kaip juos paleisti?",
+        "a":  "Komandų trumpiniai package.json lauke scripts, pvz., \"start\": \"node index.js\". Paleidžiama npm run vardas (start ir test – ir be run).",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "text",
+        "keywords":  [
+                         "komandų",
+                         "trumpiniai",
+                         "package",
+                         "json"
+                     ]
+    },
+    {
+        "q":  "Kas yra ESLint ir kam jis reikalingas?",
+        "a":  "Statinės kodo analizės įrankis: randa klaidas ir stiliaus pažeidimus pagal taisykles (.eslintrc / eslint.config.js), integruojamas į IDE, gali automatiškai taisyti (--fix).",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "text",
+        "keywords":  [
+                         "statinės",
+                         "kodo",
+                         "analizės",
+                         "įrankis"
+                     ]
+    },
+    {
+        "q":  "Kas yra Babel?",
+        "a":  "Transpiliatorius: naują JS (ES6+, JSX) paverčia senesnėms naršyklėms suprantamu kodu. Konfigūruojamas .babelrc / babel.config.js su presets (pvz., @babel/preset-env, preset-react) ir plugins.",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "choice",
+        "keywords":  [
+                         "transpiliatorius",
+                         "naują",
+                         "es6",
+                         "jsx"
+                     ]
+    },
+    {
+        "q":  "Kas yra Webpack?",
+        "a":  "Modulių pakuotojas (bundler): pradėdamas nuo entry taško sujungia modulius į vieną ar kelis paketus (output), per loaders transformuoja failus (babel-loader, css-loader), plugins optimizuoja (minifikacija ir kt.). Konfigūracija – webpack.config.js.",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "text",
+        "keywords":  [
+                         "modulių",
+                         "pakuotojas",
+                         "bundler",
+                         "pradėdamas"
+                     ]
+    },
+    {
+        "q":  "Kokios pagrindinės Webpack konfigūracijos sąvokos?",
+        "a":  "entry, output, loaders (module.rules), plugins, mode (development/production), devServer.",
+        "section":  "7. NodeJS, NPM ir kūrimo įrankiai",
+        "type":  "text",
+        "keywords":  [
+                         "entry",
+                         "output",
+                         "loaders",
+                         "module"
+                     ]
+    },
+    {
+        "q":  "Kokie pagrindiniai Chrome DevTools skydeliai?",
+        "a":  "Elements (DOM ir CSS), Console, Sources (kodas ir derinimas), Network (užklausos), Performance (profiliavimas), Memory, Application (storage, cookies), Lighthouse (auditas).",
+        "section":  "8. Kodo analizė ir derinimas (Chrome DevTools)",
+        "type":  "choice",
+        "keywords":  [
+                         "elements",
+                         "dom",
+                         "css",
+                         "console"
+                     ]
+    },
+    {
+        "q":  "Kaip DevTools koreguoti CSS realiu laiku?",
+        "a":  "Elements skydelyje pasirinkti elementą ir Styles dalyje keisti/pridėti savybes – pakeitimai matomi iš karto (nesaugomi į failą).",
+        "section":  "8. Kodo analizė ir derinimas (Chrome DevTools)",
+        "type":  "text",
+        "keywords":  [
+                         "elements",
+                         "skydelyje",
+                         "pasirinkti",
+                         "elementą"
+                     ]
+    },
+    {
+        "q":  "Kas yra breakpoint ir kaip jį nustatyti?",
+        "a":  "Kodo sustabdymo taškas. Sources skydelyje paspaudus ant eilutės numerio arba kode parašius debugger;. Sustojus galima tikrinti kintamuosius, call stack, žingsniuoti (step over/into/out).",
+        "section":  "8. Kodo analizė ir derinimas (Chrome DevTools)",
+        "type":  "text",
+        "keywords":  [
+                         "kodo",
+                         "sustabdymo",
+                         "taškas",
+                         "sources"
+                     ]
+    },
+    {
+        "q":  "Kas yra sąlyginis breakpoint?",
+        "a":  "Breakpoint, kuris sustabdo vykdymą tik kai tenkinama nurodyta sąlyga, pvz., i === 50.",
+        "section":  "8. Kodo analizė ir derinimas (Chrome DevTools)",
+        "type":  "choice",
+        "keywords":  [
+                         "breakpoint",
+                         "kuris",
+                         "sustabdo",
+                         "vykdymą"
+                     ]
+    },
+    {
+        "q":  "Kam skirti Performance ir Lighthouse įrankiai?",
+        "a":  "Performance – greitaveikos profiliavimas (kas užima CPU laiką, renderinimas). Lighthouse – auditas: našumas, prieinamumas, SEO, gerosios praktikos.",
+        "section":  "8. Kodo analizė ir derinimas (Chrome DevTools)",
+        "type":  "text",
+        "keywords":  [
+                         "performance",
+                         "greitaveikos",
+                         "profiliavimas",
+                         "kas"
+                     ]
+    },
+    {
+        "q":  "Kokie JavaScript primityvūs duomenų tipai?",
+        "a":  "string, number, bigint, boolean, undefined, null, symbol. Visa kita – objektai (įskaitant masyvus ir funkcijas).",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "string",
+                         "number",
+                         "bigint",
+                         "boolean"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi var, let ir const?",
+        "a":  "var – funkcijos sritis, iškeliamas (hoisting) su reikšme undefined, galima perdeklaruoti. let – bloko sritis, galima priskirti iš naujo. const – bloko sritis, negalima priskirti iš naujo (bet objekto turinį keisti galima).",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "choice",
+        "keywords":  [
+                         "var",
+                         "funkcijos",
+                         "sritis",
+                         "iškeliamas"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi == ir ===?",
+        "a":  "== lygina po tipų konversijos (\"5\" == 5 → true); === griežtas – lygina ir tipą (\"5\" === 5 → false).",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "lygina",
+                         "tipų",
+                         "konversijos",
+                         "true"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi null ir undefined?",
+        "a":  "undefined – reikšmė nepriskirta; null – sąmoningai priskirta „jokia reikšmė“. typeof null grąžina \"object\" (istorinė klaida).",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "undefined",
+                         "reikšmė",
+                         "nepriskirta",
+                         "null"
+                     ]
+    },
+    {
+        "q":  "Kokie yra priskyrimo, aritmetiniai ir palyginimo operatoriai?",
+        "a":  "Priskyrimo: = += -= *= /= %= **=. Aritmetiniai: + - * / % ** ++ --. Palyginimo: == === != !== \u003e \u003c \u003e= \u003c=.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "choice",
+        "keywords":  [
+                         "priskyrimo",
+                         "aritmetiniai",
+                         "palyginimo"
+                     ]
+    },
+    {
+        "q":  "Kokie loginiai operatoriai ir kas yra „short-circuit“?",
+        "a":  "\u0026\u0026, ||, !, ??. Short-circuit – antras operandas neskaičiuojamas, jei rezultatas aiškus iš pirmo: a || b grąžina a, jei a truthy.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "short",
+                         "circuit",
+                         "antras",
+                         "operandas"
+                     ]
+    },
+    {
+        "q":  "Kokios reikšmės JavaScript yra „falsy“?",
+        "a":  "false, 0, -0, 0n, \"\", null, undefined, NaN.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "false",
+                         "null",
+                         "undefined",
+                         "nan"
+                     ]
+    },
+    {
+        "q":  "Kokie operatoriai skirti bitų operacijoms?",
+        "a":  "\u0026 (AND), | (OR), ^ (XOR), ~ (NOT), \u003c\u003c, \u003e\u003e, \u003e\u003e\u003e (poslinkiai). Pvz., 5 \u0026 3 === 1.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "choice",
+        "keywords":  [
+                         "and",
+                         "xor",
+                         "not",
+                         "poslinkiai"
+                     ]
+    },
+    {
+        "q":  "Kada vietoj if-else geriau naudoti switch? Kam reikalingas break?",
+        "a":  "Kai viena reikšmė lyginama su daug konkrečių variantų. break sustabdo vykdymą, kitaip vykdymas „prakrenta“ į kitą case.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "kai",
+                         "viena",
+                         "reikšmė",
+                         "lyginama"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi while ir do...while?",
+        "a":  "while tikrina sąlygą prieš kiekvieną iteraciją (gali neįvykti nė karto); do...while – po iteracijos (įvyks bent kartą).",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "while",
+                         "tikrina",
+                         "sąlygą",
+                         "prieš"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi for...in ir for...of?",
+        "a":  "for...in eina per objekto savybių raktus (pavadinimus); for...of – per iteruojamo objekto (masyvo, string, Map, Set) reikšmes.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "choice",
+        "keywords":  [
+                         "for",
+                         "eina",
+                         "per",
+                         "objekto"
+                     ]
+    },
+    {
+        "q":  "Kas yra template literals?",
+        "a":  "Eilutės su atvirkštinėmis kabutėmis: `Labas, ${vardas}!` – leidžia įterpti išraiškas ir rašyti kelių eilučių tekstą.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "eilutės",
+                         "atvirkštinėmis",
+                         "kabutėmis",
+                         "labas"
+                     ]
+    },
+    {
+        "q":  "Kas yra destrukturizacija (destructuring)?",
+        "a":  "Reikšmių išskleidimas į kintamuosius: const {vardas, amzius} = asmuo;, const [a, b] = masyvas;.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "reikšmių",
+                         "išskleidimas",
+                         "kintamuosius",
+                         "const"
+                     ]
+    },
+    {
+        "q":  "Kas yra supaprastinta objektų notacija (ES6)?",
+        "a":  "Kai kintamojo ir savybės vardai sutampa: {vardas} vietoj {vardas: vardas}; metodai be function: { sakyk() {} }; skaičiuojami raktai {[raktas]: 1}.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "choice",
+        "keywords":  [
+                         "kai",
+                         "kintamojo",
+                         "savybės",
+                         "vardai"
+                     ]
+    },
+    {
+        "q":  "Kaip veikia import/export?",
+        "a":  "ES moduliai: export const x / export default f; importuojama import f, { x } from \u0027./failas.js\u0027. Vardinių eksportų gali būti daug, default – vienas.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "moduliai",
+                         "export",
+                         "const",
+                         "default"
+                     ]
+    },
+    {
+        "q":  "Kas yra spread ir rest operatorius (...)?",
+        "a":  "Spread išskleidžia: [...a, ...b], {...obj, x: 1}. Rest surenka likusius: function f(...args), const [first, ...rest] = arr.",
+        "section":  "9. JavaScript sintaksė, tipai, operatoriai",
+        "type":  "text",
+        "keywords":  [
+                         "spread",
+                         "išskleidžia",
+                         "obj",
+                         "rest"
+                     ]
+    },
+    {
+        "q":  "Kaip sukurti paprastą objektą?",
+        "a":  "Literalu {}, new Object(), Object.create(proto), konstruktoriaus funkcija arba klase.",
+        "section":  "10. Objektai",
+        "type":  "choice",
+        "keywords":  [
+                         "literalu",
+                         "new",
+                         "object",
+                         "create"
+                     ]
+    },
+    {
+        "q":  "Kas yra prototipas ir prototipų grandinė?",
+        "a":  "Kiekvienas objektas turi nuorodą į prototipą (kitą objektą). Neradus savybės objekte, ji ieškoma prototipe, jo prototipe ir t. t. iki null. Taip JS realizuoja paveldėjimą.",
+        "section":  "10. Objektai",
+        "type":  "text",
+        "keywords":  [
+                         "kiekvienas",
+                         "objektas",
+                         "turi",
+                         "nuorodą"
+                     ]
+    },
+    {
+        "q":  "Kaip išplėsti / sujungti objektus?",
+        "a":  "Object.assign(target, ...sources) arba spread {...a, ...b}; paveldėjimas per prototipus ar class ... extends.",
+        "section":  "10. Objektai",
+        "type":  "text",
+        "keywords":  [
+                         "object",
+                         "assign",
+                         "target",
+                         "sources"
+                     ]
+    },
+    {
+        "q":  "Kaip objektai saugomi atmintyje? Kas atsitinka const b = a?",
+        "a":  "Primityvai kopijuojami pagal reikšmę, objektai – pagal nuorodą. b = a abu kintamieji rodo į tą patį objektą, todėl pakeitus b.x pasikeis ir a.x.",
+        "section":  "10. Objektai",
+        "type":  "choice",
+        "keywords":  [
+                         "primityvai",
+                         "kopijuojami",
+                         "pagal",
+                         "reikšmę"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi paviršinė (shallow) ir gilioji (deep) kopija?",
+        "a":  "Paviršinė kopijuoja tik pirmo lygio savybes (vidiniai objektai bendri) – spread, Object.assign. Gilioji kopijuoja visus lygius – structuredClone().",
+        "section":  "10. Objektai",
+        "type":  "text",
+        "keywords":  [
+                         "paviršinė",
+                         "kopijuoja",
+                         "tik",
+                         "pirmo"
+                     ]
+    },
+    {
+        "q":  "Kas yra immutability ir kaip ją pasiekti?",
+        "a":  "Duomenys po sukūrimo nekeičiami – kuriamos naujos kopijos su pakeitimais. Priemonės: spread, map/filter vietoj mutacijų, Object.freeze().",
+        "section":  "10. Objektai",
+        "type":  "text",
+        "keywords":  [
+                         "duomenys",
+                         "sukūrimo",
+                         "nekeičiami",
+                         "kuriamos"
+                     ]
+    },
+    {
+        "q":  "Kokios naudingos pagalbinės Object funkcijos?",
+        "a":  "Object.keys(), Object.values(), Object.entries(), Object.assign(), Object.freeze(), Object.create(), Object.fromEntries().",
+        "section":  "10. Objektai",
+        "type":  "choice",
+        "keywords":  [
+                         "object",
+                         "keys",
+                         "values",
+                         "entries"
+                     ]
+    },
+    {
+        "q":  "Kokiais būdais galima aprašyti funkciją?",
+        "a":  "Deklaracija function f() {}, išraiška const f = function() {}, arrow const f = () =\u003e {}, metodas objekte/klasėje, konstruktorius new Function (retai).",
+        "section":  "11. Funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "deklaracija",
+                         "function",
+                         "išraiška",
+                         "const"
+                     ]
+    },
+    {
+        "q":  "Kuo arrow funkcijos skiriasi nuo įprastų?",
+        "a":  "Neturi savo this (paima iš aplinkos), neturi arguments, negali būti konstruktoriai (new), trumpesnė sintaksė su numanomu return.",
+        "section":  "11. Funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "neturi",
+                         "savo",
+                         "this",
+                         "paima"
+                     ]
+    },
+    {
+        "q":  "Kas yra scope (sritis)? Kokios yra sritys?",
+        "a":  "Kintamųjų matomumo zona: globali, funkcijos, bloko (let/const), modulio. Vidinė sritis mato išorinę, bet ne atvirkščiai.",
+        "section":  "11. Funkcijos",
+        "type":  "choice",
+        "keywords":  [
+                         "kintamųjų",
+                         "matomumo",
+                         "zona",
+                         "globali"
+                     ]
+    },
+    {
+        "q":  "Kas yra uždarinys (closure)?",
+        "a":  "Funkcija, kuri „prisimena“ savo išorinės srities kintamuosius net ir tai sričiai baigus vykdymą. Pvz., skaitiklio funkcija, grąžinanti vidinę funkciją.",
+        "section":  "11. Funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "funkcija",
+                         "kuri",
+                         "prisimena",
+                         "savo"
+                     ]
+    },
+    {
+        "q":  "Kas yra hoisting?",
+        "a":  "Deklaracijų „iškėlimas“ į srities pradžią: funkcijų deklaracijas galima kviesti prieš jų aprašymą; var iškeliamas su undefined; let/const – „laikinoji mirties zona“ (TDZ) iki deklaracijos.",
+        "section":  "11. Funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "deklaracijų",
+                         "iškėlimas",
+                         "srities",
+                         "pradžią"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia „funkcijos – objektai“ (pirmos klasės)?",
+        "a":  "Funkciją galima priskirti kintamajam, perduoti kaip argumentą, grąžinti iš kitos funkcijos, jai pridėti savybių.",
+        "section":  "11. Funkcijos",
+        "type":  "choice",
+        "keywords":  [
+                         "funkciją",
+                         "galima",
+                         "priskirti",
+                         "kintamajam"
+                     ]
+    },
+    {
+        "q":  "Kas yra this ir kaip pakeisti jo reikšmę (binding)?",
+        "a":  "this – kontekstas, priklausantis nuo to, kaip funkcija iškviesta. Keičiama call(ctx, a, b), apply(ctx, [a, b]) (iškviečia iš karto) ir bind(ctx) (grąžina naują susietą funkciją).",
+        "section":  "11. Funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "this",
+                         "kontekstas",
+                         "priklausantis",
+                         "nuo"
+                     ]
+    },
+    {
+        "q":  "Kas yra anoniminė funkcija?",
+        "a":  "Funkcija be vardo, dažniausiai perduodama kaip callback: arr.map(function (x) { return x * 2; }).",
+        "section":  "11. Funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "funkcija",
+                         "vardo",
+                         "dažniausiai",
+                         "perduodama"
+                     ]
+    },
+    {
+        "q":  "Kas yra IIFE ir kam ji naudojama?",
+        "a":  "Immediately Invoked Function Expression – funkcija, iškviečiama iš karto ją aprašius: (function () { ... })();. Sukuria atskirą sritį, kad kintamieji neterštų globalios.",
+        "section":  "11. Funkcijos",
+        "type":  "choice",
+        "keywords":  [
+                         "immediately",
+                         "invoked",
+                         "function",
+                         "expression"
+                     ]
+    },
+    {
+        "q":  "Kokios dažniausios Math funkcijos?",
+        "a":  "Math.round, floor, ceil, trunc, abs, min, max, pow, sqrt, random, konstanta Math.PI.",
+        "section":  "11. Funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "math",
+                         "round",
+                         "floor",
+                         "ceil"
+                     ]
+    },
+    {
+        "q":  "Kaip gauti atsitiktinį sveiką skaičių nuo 1 iki 10?",
+        "a":  "Math.floor(Math.random() * 10) + 1.",
+        "section":  "11. Funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "math",
+                         "floor",
+                         "random"
+                     ]
+    },
+    {
+        "q":  "Ką daro find?",
+        "a":  "Grąžina pirmą elementą, tenkinantį sąlygą, arba undefined. (findIndex – jo indeksą.)",
+        "section":  "12. Masyvų funkcijos",
+        "type":  "choice",
+        "keywords":  [
+                         "grąžina",
+                         "pirmą",
+                         "elementą",
+                         "tenkinantį"
+                     ]
+    },
+    {
+        "q":  "Ką daro filter?",
+        "a":  "Grąžina naują masyvą su visais sąlygą tenkinančiais elementais; originalo nekeičia.",
+        "section":  "12. Masyvų funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "grąžina",
+                         "naują",
+                         "masyvą",
+                         "visais"
+                     ]
+    },
+    {
+        "q":  "Ką daro map?",
+        "a":  "Grąžina naują tokio pat ilgio masyvą, kurio kiekvienas elementas – callback rezultatas: [1,2,3].map(x =\u003e x * 2) → [2,4,6].",
+        "section":  "12. Masyvų funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "grąžina",
+                         "naują",
+                         "tokio",
+                         "pat"
+                     ]
+    },
+    {
+        "q":  "Ką daro reduce?",
+        "a":  "Sutraukia masyvą į vieną reikšmę naudodamas akumuliatorių: [1,2,3].reduce((sum, x) =\u003e sum + x, 0) → 6.",
+        "section":  "12. Masyvų funkcijos",
+        "type":  "choice",
+        "keywords":  [
+                         "sutraukia",
+                         "masyvą",
+                         "vieną",
+                         "reikšmę"
+                     ]
+    },
+    {
+        "q":  "Kaip veikia sort ir kokia dažna klaida?",
+        "a":  "Rikiuoja masyvą vietoje (keičia originalą). Be lyginimo funkcijos rikiuoja kaip eilutes: [10,2,1].sort() → [1,10,2]. Skaičiams: sort((a, b) =\u003e a - b).",
+        "section":  "12. Masyvų funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "rikiuoja",
+                         "masyvą",
+                         "vietoje",
+                         "keičia"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi forEach ir map?",
+        "a":  "forEach tik įvykdo veiksmą kiekvienam elementui ir grąžina undefined; map grąžina naują masyvą.",
+        "section":  "12. Masyvų funkcijos",
+        "type":  "text",
+        "keywords":  [
+                         "foreach",
+                         "tik",
+                         "įvykdo",
+                         "veiksmą"
+                     ]
+    },
+    {
+        "q":  "Kurie masyvo metodai keičia originalą (mutuoja)?",
+        "a":  "push, pop, shift, unshift, splice, sort, reverse, fill. Nekeičia: map, filter, slice, concat, reduce, find (ir naujieji toSorted, toReversed).",
+        "section":  "12. Masyvų funkcijos",
+        "type":  "choice",
+        "keywords":  [
+                         "push",
+                         "pop",
+                         "shift",
+                         "unshift"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi klasė ir objektas?",
+        "a":  "Klasė – šablonas (aprašas), objektas – konkretus klasės egzempliorius (instancija), sukurtas su new.",
+        "section":  "13. Objektinis programavimas",
+        "type":  "text",
+        "keywords":  [
+                         "klasė",
+                         "šablonas",
+                         "aprašas",
+                         "objektas"
+                     ]
+    },
+    {
+        "q":  "Kokie keturi OOP principai?",
+        "a":  "Enkapsuliacija, paveldėjimas, polimorfizmas, abstrakcija.",
+        "section":  "13. Objektinis programavimas",
+        "type":  "text",
+        "keywords":  [
+                         "enkapsuliacija",
+                         "paveldėjimas",
+                         "polimorfizmas",
+                         "abstrakcija"
+                     ]
+    },
+    {
+        "q":  "Kas yra enkapsuliacija ir kaip ji realizuojama JS?",
+        "a":  "Duomenų ir metodų sujungimas bei vidinės būsenos paslėpimas nuo išorės. JS – privatūs laukai #laukas, uždariniai, get/set.",
+        "section":  "13. Objektinis programavimas",
+        "type":  "choice",
+        "keywords":  [
+                         "duomenų",
+                         "metodų",
+                         "sujungimas",
+                         "bei"
+                     ]
+    },
+    {
+        "q":  "Kas yra paveldėjimas ir kaip jis aprašomas?",
+        "a":  "Klasė perima kitos klasės savybes ir metodus: class Suo extends Gyvunas { constructor() { super(); } }.",
+        "section":  "13. Objektinis programavimas",
+        "type":  "text",
+        "keywords":  [
+                         "klasė",
+                         "perima",
+                         "kitos",
+                         "klasės"
+                     ]
+    },
+    {
+        "q":  "Kas yra polimorfizmas?",
+        "a":  "Skirtingų klasių objektai gali būti naudojami per tą pačią sąsają, o tas pats metodas (pvz., garsas()) kiekvienoje klasėje veikia savaip (metodo perrašymas).",
+        "section":  "13. Objektinis programavimas",
+        "type":  "text",
+        "keywords":  [
+                         "skirtingų",
+                         "klasių",
+                         "objektai",
+                         "gali"
+                     ]
+    },
+    {
+        "q":  "Kas yra constructor ir super?",
+        "a":  "constructor – metodas, vykdomas kuriant objektą (new), inicializuoja savybes. super() iškviečia tėvinės klasės konstruktorių, super.metodas() – tėvo metodą.",
+        "section":  "13. Objektinis programavimas",
+        "type":  "choice",
+        "keywords":  [
+                         "constructor",
+                         "metodas",
+                         "vykdomas",
+                         "kuriant"
+                     ]
+    },
+    {
+        "q":  "Kas yra statinis metodas?",
+        "a":  "Metodas, priklausantis pačiai klasei, ne egzemplioriui: static sukurti() {}, kviečiamas Klase.sukurti(). Pvz., Math.max, Array.isArray.",
+        "section":  "13. Objektinis programavimas",
+        "type":  "text",
+        "keywords":  [
+                         "metodas",
+                         "priklausantis",
+                         "pačiai",
+                         "klasei"
+                     ]
+    },
+    {
+        "q":  "Kas yra DOM?",
+        "a":  "Document Object Model – HTML dokumento medžio pavidalo objektinis modelis, per kurį JavaScript gali skaityti ir keisti puslapio turinį, struktūrą ir stilių.",
+        "section":  "14. DOM",
+        "type":  "text",
+        "keywords":  [
+                         "document",
+                         "object",
+                         "model",
+                         "html"
+                     ]
+    },
+    {
+        "q":  "Kaip surasti DOM elementus?",
+        "a":  "getElementById, getElementsByClassName, getElementsByTagName, querySelector (pirmas atitikmuo), querySelectorAll (visi, NodeList).",
+        "section":  "14. DOM",
+        "type":  "choice",
+        "keywords":  [
+                         "getelementbyid",
+                         "getelementsbyclassname",
+                         "getelementsbytagname",
+                         "queryselector"
+                     ]
+    },
+    {
+        "q":  "Kaip sukurti ir įterpti naują elementą?",
+        "a":  "const el = document.createElement(\u0027li\u0027); el.textContent = \u0027Tekstas\u0027; sarasas.append(el); (arba appendChild). Pašalinti – el.remove().",
+        "section":  "14. DOM",
+        "type":  "text",
+        "keywords":  [
+                         "const",
+                         "document",
+                         "createelement",
+                         "textcontent"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi textContent ir innerHTML?",
+        "a":  "textContent nustato gryną tekstą (saugu); innerHTML interpretuoja HTML – su vartotojo duomenimis kyla XSS pavojus.",
+        "section":  "14. DOM",
+        "type":  "text",
+        "keywords":  [
+                         "textcontent",
+                         "nustato",
+                         "gryną",
+                         "tekstą"
+                     ]
+    },
+    {
+        "q":  "Kaip JS pakeisti elemento stilių?",
+        "a":  "el.style.color = \u0027red\u0027 arba geriau – klasėmis: el.classList.add/remove/toggle(\u0027aktyvus\u0027).",
+        "section":  "14. DOM",
+        "type":  "choice",
+        "keywords":  [
+                         "style",
+                         "color",
+                         "red",
+                         "arba"
+                     ]
+    },
+    {
+        "q":  "Kaip prijungti įvykio klausytoją? Kas yra event bubbling?",
+        "a":  "el.addEventListener(\u0027click\u0027, handler). Bubbling – įvykis kyla nuo tikslinio elemento aukštyn per tėvus; sustabdoma e.stopPropagation(). Numatytas veiksmas atšaukiamas e.preventDefault().",
+        "section":  "14. DOM",
+        "type":  "text",
+        "keywords":  [
+                         "addeventlistener",
+                         "click",
+                         "handler",
+                         "bubbling"
+                     ]
+    },
+    {
+        "q":  "Kas yra įvykių delegavimas?",
+        "a":  "Vienas klausytojas tėviniame elemente apdoroja vaikų įvykius (per e.target), pasinaudojant bubbling. Veikia ir dinamiškai pridėtiems elementams.",
+        "section":  "14. DOM",
+        "type":  "text",
+        "keywords":  [
+                         "vienas",
+                         "klausytojas",
+                         "tėviniame",
+                         "elemente"
+                     ]
+    },
+    {
+        "q":  "Kaip Node\u0027e skaityti failą?",
+        "a":  "Su fs moduliu: fs.readFile(kelias, \u0027utf8\u0027, callback), await fs.promises.readFile(...) arba sinchroniškai fs.readFileSync.",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "choice",
+        "keywords":  [
+                         "moduliu",
+                         "readfile",
+                         "kelias",
+                         "utf8"
+                     ]
+    },
+    {
+        "q":  "Kas yra standartinė įvestis/išvestis Node\u0027e?",
+        "a":  "Srautai process.stdin, process.stdout, process.stderr; console.log rašo į stdout.",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "text",
+        "keywords":  [
+                         "srautai",
+                         "process",
+                         "stdin",
+                         "stdout"
+                     ]
+    },
+    {
+        "q":  "Kaip sukurti paprastą HTTP serverį be karkaso?",
+        "a":  "http.createServer((req, res) =\u003e { res.end(\u0027Labas\u0027); }).listen(3000);",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "text",
+        "keywords":  [
+                         "http",
+                         "createserver",
+                         "req",
+                         "res"
+                     ]
+    },
+    {
+        "q":  "Kas yra Express?",
+        "a":  "Minimalistinis Node.js web karkasas maršrutams (routing), tarpinėms funkcijoms (middleware) ir užklausų/atsakymų apdorojimui.",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "choice",
+        "keywords":  [
+                         "minimalistinis",
+                         "node",
+                         "web",
+                         "karkasas"
+                     ]
+    },
+    {
+        "q":  "Kaip Express aprašomas maršrutas?",
+        "a":  "app.get(\u0027/gyvunai/:id\u0027, (req, res) =\u003e { res.json(...) }). Parametrai – req.params, užklausos eilutė – req.query, kūnas – req.body (su express.json()).",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "text",
+        "keywords":  [
+                         "app",
+                         "get",
+                         "gyvunai",
+                         "req"
+                     ]
+    },
+    {
+        "q":  "Kas yra middleware Express\u0027e?",
+        "a":  "Funkcija (req, res, next), vykdoma tarp užklausos gavimo ir atsakymo: autentifikacija, logavimas, JSON parsinimas, validacija. next() perduoda valdymą toliau.",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "text",
+        "keywords":  [
+                         "funkcija",
+                         "req",
+                         "res",
+                         "next"
+                     ]
+    },
+    {
+        "q":  "Kodėl būtina validuoti užklausas serveryje?",
+        "a":  "Kliento duomenimis negalima pasitikėti – kliento validaciją galima apeiti. Serverio validacija apsaugo nuo neteisingų duomenų, injekcijų ir klaidų.",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "choice",
+        "keywords":  [
+                         "kliento",
+                         "duomenimis",
+                         "negalima",
+                         "pasitikėti"
+                     ]
+    },
+    {
+        "q":  "Kokie dažniausi HTTP atsakymo kodai?",
+        "a":  "200 OK, 201 Created, 204 No Content, 400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found, 500 Internal Server Error.",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "text",
+        "keywords":  [
+                         "200",
+                         "201",
+                         "created",
+                         "204"
+                     ]
+    },
+    {
+        "q":  "Kas yra REST API?",
+        "a":  "API stilius, kai resursai pasiekiami per URL, o veiksmai nusakomi HTTP metodais (GET – gauti, POST – sukurti, PUT/PATCH – keisti, DELETE – trinti); be būsenos (stateless).",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "text",
+        "keywords":  [
+                         "api",
+                         "stilius",
+                         "kai",
+                         "resursai"
+                     ]
+    },
+    {
+        "q":  "Kas yra ORM / ODM?",
+        "a":  "Object-Relational (Document) Mapping – įrankis, susiejantis duomenų bazės įrašus su programos objektais, kad nereikėtų rašyti grynų užklausų. Pvz., Sequelize, Prisma (SQL), Mongoose (MongoDB).",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "choice",
+        "keywords":  [
+                         "object",
+                         "relational",
+                         "document",
+                         "mapping"
+                     ]
+    },
+    {
+        "q":  "Kas yra Mongoose schema ir modelis?",
+        "a":  "Schema aprašo dokumento laukus, tipus ir validaciją; modelis (mongoose.model(\u0027Gyvunas\u0027, schema)) suteikia metodus: find, findById, create, updateOne, deleteOne.",
+        "section":  "15. Serverio pusė: Node, Express, duomenų bazės",
+        "type":  "text",
+        "keywords":  [
+                         "schema",
+                         "aprašo",
+                         "dokumento",
+                         "laukus"
+                     ]
+    },
+    {
+        "q":  "Kas yra React ir kuo jis skiriasi nuo Angular ir Vue?",
+        "a":  "React – biblioteka UI kurti iš komponentų (Meta), naudoja JSX ir virtualų DOM. Angular – pilnas karkasas (Google), TypeScript, dvikryptis susiejimas. Vue – progresyvus karkasas su šablonais, lengvai išmokstamas.",
+        "section":  "16. React",
+        "type":  "text",
+        "keywords":  [
+                         "react",
+                         "biblioteka",
+                         "kurti",
+                         "komponentų"
+                     ]
+    },
+    {
+        "q":  "Kas yra React komponentas?",
+        "a":  "Pakartotinai naudojama UI dalis – funkcija (arba klasė), kuri gauna props ir grąžina JSX.",
+        "section":  "16. React",
+        "type":  "choice",
+        "keywords":  [
+                         "pakartotinai",
+                         "naudojama",
+                         "dalis",
+                         "funkcija"
+                     ]
+    },
+    {
+        "q":  "Kas yra JSX ir kuo jis skiriasi nuo HTML?",
+        "a":  "JavaScript sintaksės plėtinys, panašus į HTML. Skirtumai: className vietoj class, htmlFor vietoj for, camelCase įvykiai (onClick), JS išraiškos {}, būtina uždaryti visas žymes, vienas šakninis elementas (arba Fragment).",
+        "section":  "16. React",
+        "type":  "text",
+        "keywords":  [
+                         "javascript",
+                         "sintaksės",
+                         "plėtinys",
+                         "panašus"
+                     ]
+    },
+    {
+        "q":  "Kas yra props?",
+        "a":  "Duomenys, perduodami iš tėvinio komponento vaikiniam; vaikui jie tik skaitomi (read-only).",
+        "section":  "16. React",
+        "type":  "text",
+        "keywords":  [
+                         "duomenys",
+                         "perduodami",
+                         "tėvinio",
+                         "komponento"
+                     ]
+    },
+    {
+        "q":  "Kas yra state ir kuo jis skiriasi nuo props?",
+        "a":  "State – komponento vidinė, kintanti būsena (useState); jai pasikeitus komponentas perpiešiamas. Props ateina iš išorės ir komponentas jų nekeičia.",
+        "section":  "16. React",
+        "type":  "choice",
+        "keywords":  [
+                         "state",
+                         "komponento",
+                         "vidinė",
+                         "kintanti"
+                     ]
+    },
+    {
+        "q":  "Kodėl state negalima keisti tiesiogiai?",
+        "a":  "React neaptiks pakeitimo ir neperpieš komponento. Reikia kviesti setter\u0027į su nauja reikšme/kopija: setItems([...items, naujas]).",
+        "section":  "16. React",
+        "type":  "text",
+        "keywords":  [
+                         "react",
+                         "neaptiks",
+                         "pakeitimo",
+                         "neperpieš"
+                     ]
+    },
+    {
+        "q":  "Kokie yra React lifecycle metodai?",
+        "a":  "Klasėse: constructor, render, componentDidMount, componentDidUpdate, componentWillUnmount (+ shouldComponentUpdate). Funkciniuose komponentuose – useEffect (su priklausomybių masyvu ir cleanup funkcija).",
+        "section":  "16. React",
+        "type":  "text",
+        "keywords":  [
+                         "klasėse",
+                         "constructor",
+                         "render",
+                         "componentdidmount"
+                     ]
+    },
+    {
+        "q":  "Kaip React apdorojami įvykiai?",
+        "a":  "Per camelCase atributus su funkcija: \u003cbutton onClick={handleClick}\u003e. React naudoja SyntheticEvent apvalkalą.",
+        "section":  "16. React",
+        "type":  "choice",
+        "keywords":  [
+                         "per",
+                         "camelcase",
+                         "atributus",
+                         "funkcija"
+                     ]
+    },
+    {
+        "q":  "Kas yra Stateless Functional Component?",
+        "a":  "Funkcinis komponentas be vidinės būsenos – tik gauna props ir grąžina JSX (grynas atvaizdavimas).",
+        "section":  "16. React",
+        "type":  "text",
+        "keywords":  [
+                         "funkcinis",
+                         "komponentas",
+                         "vidinės",
+                         "būsenos"
+                     ]
+    },
+    {
+        "q":  "Kas yra Higher-Order Component (HOC)?",
+        "a":  "Funkcija, kuri priima komponentą ir grąžina naują komponentą su papildoma logika: const Apsaugotas = withAuth(Puslapis).",
+        "section":  "16. React",
+        "type":  "text",
+        "keywords":  [
+                         "funkcija",
+                         "kuri",
+                         "priima",
+                         "komponentą"
+                     ]
+    },
+    {
+        "q":  "Kaip React realizuojamas puslapiavimas (routing)?",
+        "a":  "React Router: BrowserRouter, Routes, Route path=\"...\" element={...}, nuorodos Link, parametrai useParams. Puslapis neperkraunamas (SPA).",
+        "section":  "16. React",
+        "type":  "choice",
+        "keywords":  [
+                         "react",
+                         "router",
+                         "browserrouter",
+                         "routes"
+                     ]
+    },
+    {
+        "q":  "Kas yra SPA (single page application)?",
+        "a":  "Aplikacija, kuri įkeliama vieną kartą, o turinys keičiamas JavaScript\u0027u be pilno puslapio perkrovimo; duomenys gaunami per API.",
+        "section":  "16. React",
+        "type":  "text",
+        "keywords":  [
+                         "aplikacija",
+                         "kuri",
+                         "įkeliama",
+                         "vieną"
+                     ]
+    },
+    {
+        "q":  "Kam reikalingas key atributas sąrašuose?",
+        "a":  "Unikalus ir stabilus identifikatorius padeda React efektyviai nustatyti, kurie elementai pasikeitė, pridėti ar pašalinti.",
+        "section":  "16. React",
+        "type":  "text",
+        "keywords":  [
+                         "unikalus",
+                         "stabilus",
+                         "identifikatorius",
+                         "padeda"
+                     ]
+    },
+    {
+        "q":  "Kas yra virtualus DOM?",
+        "a":  "DOM kopija atmintyje. Pasikeitus būsenai React palygina naują ir seną versijas (reconciliation) ir tikrame DOM pakeičia tik skirtumus.",
+        "section":  "16. React",
+        "type":  "choice",
+        "keywords":  [
+                         "dom",
+                         "kopija",
+                         "atmintyje",
+                         "pasikeitus"
+                     ]
+    },
+    {
+        "q":  "Kas yra versijų kontrolės sistema ir kam ji reikalinga?",
+        "a":  "Įrankis kodo pakeitimų istorijai saugoti: galima grįžti prie ankstesnių versijų, dirbti komandoje lygiagrečiai, matyti kas ir ką keitė. Pvz., Git (paskirstyta), TFS/SVN (centralizuotos).",
+        "section":  "17. Versijavimas (Git)",
+        "type":  "text",
+        "keywords":  [
+                         "įrankis",
+                         "kodo",
+                         "pakeitimų",
+                         "istorijai"
+                     ]
+    },
+    {
+        "q":  "Ką daro git clone, git commit, git merge?",
+        "a":  "clone – nukopijuoja nuotolinę saugyklą į kompiuterį; commit – įrašo paruoštus (staged) pakeitimus į istoriją; merge – sulieja kitos šakos pakeitimus į esamą.",
+        "section":  "17. Versijavimas (Git)",
+        "type":  "text",
+        "keywords":  [
+                         "clone",
+                         "nukopijuoja",
+                         "nuotolinę",
+                         "saugyklą"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi git pull, git fetch ir git push?",
+        "a":  "fetch – parsisiunčia pakeitimus nesuliejant; pull – fetch + merge; push – išsiunčia lokalius commit\u0027us į nuotolinę saugyklą.",
+        "section":  "17. Versijavimas (Git)",
+        "type":  "choice",
+        "keywords":  [
+                         "fetch",
+                         "parsisiunčia",
+                         "pakeitimus",
+                         "nesuliejant"
+                     ]
+    },
+    {
+        "q":  "Kas yra šaka (branch) ir kaip ją sukurti?",
+        "a":  "Nepriklausoma kūrimo linija. git branch vardas / git switch -c vardas (arba git checkout -b).",
+        "section":  "17. Versijavimas (Git)",
+        "type":  "text",
+        "keywords":  [
+                         "nepriklausoma",
+                         "kūrimo",
+                         "linija",
+                         "git"
+                     ]
+    },
+    {
+        "q":  "Kas yra pull request?",
+        "a":  "Prašymas sulieti šakos pakeitimus į pagrindinę šaką; kiti komandos nariai peržiūri kodą (code review) prieš merge.",
+        "section":  "17. Versijavimas (Git)",
+        "type":  "text",
+        "keywords":  [
+                         "prašymas",
+                         "sulieti",
+                         "šakos",
+                         "pakeitimus"
+                     ]
+    },
+    {
+        "q":  "Kas yra merge konfliktas ir kaip jį išspręsti?",
+        "a":  "Kai dvi šakos pakeitė tą pačią vietą. Reikia rankiniu būdu pasirinkti teisingą variantą tarp \u003c\u003c\u003c\u003c\u003c\u003c\u003c ======= \u003e\u003e\u003e\u003e\u003e\u003e\u003e žymių, tada git add ir git commit.",
+        "section":  "17. Versijavimas (Git)",
+        "type":  "choice",
+        "keywords":  [
+                         "kai",
+                         "dvi",
+                         "šakos",
+                         "pakeitė"
+                     ]
+    },
+    {
+        "q":  "Kam skirtas .gitignore?",
+        "a":  "Nurodo failus, kurių Git neseka: node_modules, build rezultatai, .env su slaptažodžiais, IDE failai.",
+        "section":  "17. Versijavimas (Git)",
+        "type":  "text",
+        "keywords":  [
+                         "nurodo",
+                         "failus",
+                         "kurių",
+                         "git"
+                     ]
+    },
+    {
+        "q":  "Kaip eksportuoti kodo pataisymus (patch)?",
+        "a":  "git diff \u003e pataisa.patch arba git format-patch; pritaikoma git apply / git am.",
+        "section":  "17. Versijavimas (Git)",
+        "type":  "text",
+        "keywords":  [
+                         "git",
+                         "diff",
+                         "pataisa",
+                         "patch"
+                     ]
+    },
+    {
+        "q":  "Koks vartotojo pasakojimo (user story) formatas?",
+        "a":  "„Kaip \u003cvartotojo rolė\u003e, aš noriu \u003cfunkcijos\u003e, kad \u003cnauda/tikslas\u003e.“ Papildoma priėmimo kriterijais.",
+        "section":  "18. Reikalavimai ir testavimas",
+        "type":  "choice",
+        "keywords":  [
+                         "kaip",
+                         "vartotojo",
+                         "rolė",
+                         "noriu"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia INVEST kriterijai vartotojo pasakojimams?",
+        "a":  "Independent, Negotiable, Valuable, Estimable, Small, Testable.",
+        "section":  "18. Reikalavimai ir testavimas",
+        "type":  "text",
+        "keywords":  [
+                         "independent",
+                         "negotiable",
+                         "valuable",
+                         "estimable"
+                     ]
+    },
+    {
+        "q":  "Kuo vartojimo atvejis (use case) skiriasi nuo vartotojo pasakojimo?",
+        "a":  "Use case detaliai aprašo sąveikos scenarijų: aktorius, prieš sąlygos, pagrindinis ir alternatyvūs srautai, rezultatas. User story – trumpas poreikio aprašas, detalės aptariamos pokalbiu.",
+        "section":  "18. Reikalavimai ir testavimas",
+        "type":  "text",
+        "keywords":  [
+                         "use",
+                         "case",
+                         "detaliai",
+                         "aprašo"
+                     ]
+    },
+    {
+        "q":  "Kas yra Definition of Ready ir Definition of Done?",
+        "a":  "Ready – kriterijai, kada užduotis pakankamai aiški pradėti darbą (aprašyta, įvertinta, turi priėmimo kriterijus). Done – kada darbas laikomas baigtu (kodas peržiūrėtas, ištestuotas, sulietas, atitinka reikalavimus).",
+        "section":  "18. Reikalavimai ir testavimas",
+        "type":  "choice",
+        "keywords":  [
+                         "ready",
+                         "kriterijai",
+                         "kada",
+                         "užduotis"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi funkciniai ir nefunkciniai reikalavimai?",
+        "a":  "Funkciniai – KĄ sistema daro (pvz., „vartotojas gali užsiregistruoti“). Nefunkciniai – KAIP gerai (našumas, saugumas, patikimumas, prieinamumas, suderinamumas, techniniai apribojimai).",
+        "section":  "18. Reikalavimai ir testavimas",
+        "type":  "text",
+        "keywords":  [
+                         "funkciniai",
+                         "sistema",
+                         "daro",
+                         "pvz"
+                     ]
+    },
+    {
+        "q":  "Kodėl svarbu testuoti programinę įrangą?",
+        "a":  "Anksti randamos klaidos (pigiau taisyti), užtikrinama kokybė, saugu refaktorinti, testai tarnauja kaip dokumentacija.",
+        "section":  "18. Reikalavimai ir testavimas",
+        "type":  "text",
+        "keywords":  [
+                         "anksti",
+                         "randamos",
+                         "klaidos",
+                         "pigiau"
+                     ]
+    },
+    {
+        "q":  "Kokios testų rūšys (testavimo piramidė)?",
+        "a":  "Modulių (unit) – daug, greiti, tikrina atskiras funkcijas; integraciniai – kelių dalių sąveiką; End-to-end – visą sistemą vartotojo akimis, lėčiausi, mažiausiai. Taip pat priėmimo, regresiniai, našumo testai.",
+        "section":  "18. Reikalavimai ir testavimas",
+        "type":  "choice",
+        "keywords":  [
+                         "modulių",
+                         "unit",
+                         "daug",
+                         "greiti"
+                     ]
+    },
+    {
+        "q":  "Kokie JavaScript testavimo įrankiai?",
+        "a":  "Unit: Jest, Vitest, Mocha + Chai, Jasmine, (istoriškai JsUnit); React: React Testing Library. E2E: Cypress, Playwright, Selenium.",
+        "section":  "18. Reikalavimai ir testavimas",
+        "type":  "text",
+        "keywords":  [
+                         "unit",
+                         "jest",
+                         "vitest",
+                         "mocha"
+                     ]
+    },
+    {
+        "q":  "Kokia unit testo struktūra (AAA)?",
+        "a":  "Arrange (paruošti duomenis), Act (įvykdyti veiksmą), Assert (patikrinti rezultatą), pvz., expect(sum(1, 2)).toBe(3).",
+        "section":  "18. Reikalavimai ir testavimas",
+        "type":  "text",
+        "keywords":  [
+                         "arrange",
+                         "paruošti",
+                         "duomenis",
+                         "act"
+                     ]
+    },
+    {
+        "q":  "Kas yra mock?",
+        "a":  "Netikras priklausomybės pakaitalas (pvz., API ar DB), leidžiantis testuoti modulį izoliuotai ir kontroliuoti grąžinamus duomenis.",
+        "section":  "18. Reikalavimai ir testavimas",
+        "type":  "choice",
+        "keywords":  [
+                         "netikras",
+                         "priklausomybės",
+                         "pakaitalas",
+                         "pvz"
+                     ]
+    },
+    {
+        "q":  "Kas yra DBVS ir reliacinė duomenų bazė?",
+        "a":  "DBVS – programinė įranga duomenų bazėms kurti ir valdyti (MySQL, PostgreSQL, MS SQL, H2). Reliacinė DB saugo duomenis susietose lentelėse (eilutės – įrašai, stulpeliai – laukai).",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "dbvs",
+                         "programinė",
+                         "įranga",
+                         "duomenų"
+                     ]
+    },
+    {
+        "q":  "Kokie SQL sakinių tipai?",
+        "a":  "DDL (CREATE, ALTER, DROP), DML (INSERT, UPDATE, DELETE), DQL (SELECT), DCL (GRANT, REVOKE), TCL (COMMIT, ROLLBACK).",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "ddl",
+                         "create",
+                         "alter",
+                         "drop"
+                     ]
+    },
+    {
+        "q":  "Parašyk pagrindines CRUD komandas.",
+        "a":  "INSERT INTO t (a, b) VALUES (1, \u0027x\u0027);SELECT * FROM t WHERE a = 1;UPDATE t SET b = \u0027y\u0027 WHERE a = 1;DELETE FROM t WHERE a = 1;",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "choice",
+        "keywords":  [
+                         "insert",
+                         "into",
+                         "values",
+                         "select"
+                     ]
+    },
+    {
+        "q":  "Kas nutiks įvykdžius UPDATE ar DELETE be WHERE?",
+        "a":  "Pakeičiami / ištrinami VISI lentelės įrašai.",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "pakeičiami",
+                         "ištrinami",
+                         "visi",
+                         "lentelės"
+                     ]
+    },
+    {
+        "q":  "Kas yra pirminis raktas (PRIMARY KEY)?",
+        "a":  "Laukas (ar laukų rinkinys), unikaliai identifikuojantis kiekvieną įrašą; negali būti NULL ir kartotis. Dažnai su AUTO_INCREMENT.",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "laukas",
+                         "laukų",
+                         "rinkinys",
+                         "unikaliai"
+                     ]
+    },
+    {
+        "q":  "Kas yra išorinis raktas (FOREIGN KEY)?",
+        "a":  "Laukas, rodantis į kitos lentelės pirminį raktą – kuria ryšį ir užtikrina nuorodų vientisumą.",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "choice",
+        "keywords":  [
+                         "laukas",
+                         "rodantis",
+                         "kitos",
+                         "lentelės"
+                     ]
+    },
+    {
+        "q":  "Kas yra indeksas ir UNIQUE indeksas?",
+        "a":  "Indeksas – struktūra, pagreitinanti paiešką pagal stulpelį (bet lėtina įrašymą). UNIQUE indeksas papildomai neleidžia pasikartojančių reikšmių.",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "indeksas",
+                         "struktūra",
+                         "pagreitinanti",
+                         "paiešką"
+                     ]
+    },
+    {
+        "q":  "Kokie ryšių tarp lentelių tipai?",
+        "a":  "1:1, 1:N (vienas su daugeliu – per išorinį raktą), N:M (daugelis su daugeliu – per tarpinę lentelę).",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "vienas",
+                         "daugeliu",
+                         "per",
+                         "išorinį"
+                     ]
+    },
+    {
+        "q":  "Kas yra normalizavimas ir kam jis reikalingas?",
+        "a":  "Lentelių struktūros tvarkymas, kad būtų pašalintas duomenų dubliavimas ir išvengta įterpimo/atnaujinimo/trynimo anomalijų.",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "choice",
+        "keywords":  [
+                         "lentelių",
+                         "struktūros",
+                         "tvarkymas",
+                         "kad"
+                     ]
+    },
+    {
+        "q":  "Kokie 1NF, 2NF, 3NF reikalavimai?",
+        "a":  "1NF – atominės reikšmės, nėra pasikartojančių grupių. 2NF – 1NF + kiekvienas ne rakto laukas priklauso nuo viso (sudėtinio) rakto. 3NF – 2NF + nėra tranzityvių priklausomybių (ne rakto laukas nepriklauso nuo kito ne rakto lauko).",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "1nf",
+                         "atominės",
+                         "reikšmės",
+                         "nėra"
+                     ]
+    },
+    {
+        "q":  "Kas yra BCNF ir 4NF?",
+        "a":  "BCNF – kiekvienos funkcinės priklausomybės determinantas yra kandidatinis raktas (griežtesnė 3NF). 4NF – BCNF + nėra nepriklausomų daugiareikšmių priklausomybių.",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "bcnf",
+                         "kiekvienos",
+                         "funkcinės",
+                         "priklausomybės"
+                     ]
+    },
+    {
+        "q":  "Ką daro DISTINCT ir ORDER BY?",
+        "a":  "DISTINCT pašalina pasikartojančias eilutes rezultate; ORDER BY rikiuoja (ASC – didėjančiai, numatyta; DESC – mažėjančiai).",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "choice",
+        "keywords":  [
+                         "distinct",
+                         "pašalina",
+                         "pasikartojančias",
+                         "eilutes"
+                     ]
+    },
+    {
+        "q":  "Kokios agregavimo funkcijos?",
+        "a":  "COUNT, SUM, AVG, MIN, MAX.",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "count",
+                         "sum",
+                         "avg",
+                         "min"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi WHERE ir HAVING?",
+        "a":  "WHERE filtruoja eilutes prieš grupavimą; HAVING filtruoja grupes po GROUP BY (gali naudoti agregatus): SELECT rusis, COUNT(*) FROM gyvunai GROUP BY rusis HAVING COUNT(*) \u003e 5;",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "where",
+                         "filtruoja",
+                         "eilutes",
+                         "prieš"
+                     ]
+    },
+    {
+        "q":  "Kokia SELECT sakinio dalių vykdymo tvarka?",
+        "a":  "FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "choice",
+        "keywords":  [
+                         "from",
+                         "join",
+                         "where",
+                         "group"
+                     ]
+    },
+    {
+        "q":  "Kas yra Dekarto sandauga?",
+        "a":  "Kiekviena vienos lentelės eilutė sujungiama su kiekviena kitos (CROSS JOIN arba FROM a, b be sąlygos). 10 × 20 eilučių = 200 eilučių.",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "kiekviena",
+                         "vienos",
+                         "lentelės",
+                         "eilutė"
+                     ]
+    },
+    {
+        "q":  "Kokie JOIN variantai ir kuo jie skiriasi?",
+        "a":  "INNER JOIN – tik sutampančios eilutės; LEFT JOIN – visos kairės lentelės + sutampančios dešinės (kitur NULL); RIGHT JOIN – atvirkščiai; FULL OUTER JOIN – visos abiejų; CROSS JOIN – Dekarto sandauga; SELF JOIN – lentelė su savimi.",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "text",
+        "keywords":  [
+                         "inner",
+                         "join",
+                         "tik",
+                         "sutampančios"
+                     ]
+    },
+    {
+        "q":  "Kas yra DTO?",
+        "a":  "Data Transfer Object – paprastas objektas duomenims perduoti tarp sluoksnių/sistemų, turintis tik reikalingus laukus (be logikos).",
+        "section":  "19. Duomenų bazės: SQL",
+        "type":  "choice",
+        "keywords":  [
+                         "data",
+                         "transfer",
+                         "object",
+                         "paprastas"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia ACID?",
+        "a":  "Atomicity (viskas arba nieko), Consistency (DB lieka teisingoje būsenoje), Isolation (transakcijos netrukdo viena kitai), Durability (patvirtinti duomenys neprarandami).",
+        "section":  "20. NoSQL ir transakcijos",
+        "type":  "text",
+        "keywords":  [
+                         "atomicity",
+                         "viskas",
+                         "arba",
+                         "nieko"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia BASE?",
+        "a":  "Basically Available, Soft state, Eventually consistent – NoSQL sistemų modelis: prioritetas prieinamumui, duomenys tampa nuoseklūs ilgainiui.",
+        "section":  "20. NoSQL ir transakcijos",
+        "type":  "text",
+        "keywords":  [
+                         "basically",
+                         "available",
+                         "soft",
+                         "state"
+                     ]
+    },
+    {
+        "q":  "Kuo NoSQL skiriasi nuo reliacinių DB?",
+        "a":  "NoSQL – lanksti arba be schemos struktūra, horizontalus mastelis, dažnai BASE; reliacinės – griežta lentelių schema, SQL, JOIN, ACID, dažniau vertikalus mastelis.",
+        "section":  "20. NoSQL ir transakcijos",
+        "type":  "choice",
+        "keywords":  [
+                         "nosql",
+                         "lanksti",
+                         "arba",
+                         "schemos"
+                     ]
+    },
+    {
+        "q":  "Kokie NoSQL DB tipai? Pateik pavyzdžių.",
+        "a":  "Key-Value (Redis, DynamoDB), Document (MongoDB, CouchDB), Column family (Cassandra, HBase), Graph (Neo4j).",
+        "section":  "20. NoSQL ir transakcijos",
+        "type":  "text",
+        "keywords":  [
+                         "key",
+                         "value",
+                         "redis",
+                         "dynamodb"
+                     ]
+    },
+    {
+        "q":  "Kam tinka grafų DB?",
+        "a":  "Duomenims su daug ryšių: socialiniai tinklai, rekomendacijos, maršrutai (mazgai ir briaunos).",
+        "section":  "20. NoSQL ir transakcijos",
+        "type":  "text",
+        "keywords":  [
+                         "duomenims",
+                         "daug",
+                         "ryšių",
+                         "socialiniai"
+                     ]
+    },
+    {
+        "q":  "Kaip MongoDB rašomos užklausos?",
+        "a":  "db.gyvunai.find({ rusis: \u0027suo\u0027, amzius: { $gt: 2 } }), insertOne, updateOne({...}, { $set: {...} }), deleteOne.",
+        "section":  "20. NoSQL ir transakcijos",
+        "type":  "choice",
+        "keywords":  [
+                         "gyvunai",
+                         "find",
+                         "rusis",
+                         "suo"
+                     ]
+    },
+    {
+        "q":  "Kokios NoSQL užklausų optimizavimo technikos?",
+        "a":  "Indeksai, denormalizacija (duomenys įdedami į dokumentą, kad nereiktų jungti), projekcija (grąžinti tik reikiamus laukus), sharding, kešavimas, užklausų plano analizė (explain()).",
+        "section":  "20. NoSQL ir transakcijos",
+        "type":  "text",
+        "keywords":  [
+                         "indeksai",
+                         "denormalizacija",
+                         "duomenys",
+                         "įdedami"
+                     ]
+    },
+    {
+        "q":  "Kas yra serveris ir kokios jo funkcijos?",
+        "a":  "Kompiuteris ar programa, teikianti paslaugas klientams per tinklą: web, failų, DB, pašto, DNS ir kt.",
+        "section":  "21. Serveriai, OS, paketai, web serveris",
+        "type":  "text",
+        "keywords":  [
+                         "kompiuteris",
+                         "programa",
+                         "teikianti",
+                         "paslaugas"
+                     ]
+    },
+    {
+        "q":  "Kas yra virtualizacija ir kokie jos tipai?",
+        "a":  "Kelių virtualių mašinų paleidimas viename fiziniame kompiuteryje. Hipervizoriai: 1 tipo (tiesiai ant aparatūros – VMware ESXi, Hyper-V) ir 2 tipo (ant OS – VirtualBox, VMware Workstation). Taip pat konteinerizacija (Docker).",
+        "section":  "21. Serveriai, OS, paketai, web serveris",
+        "type":  "choice",
+        "keywords":  [
+                         "kelių",
+                         "virtualių",
+                         "mašinų",
+                         "paleidimas"
+                     ]
+    },
+    {
+        "q":  "Kokie pagrindiniai Linux katalogai?",
+        "a":  "/ šaknis, /home vartotojų, /etc konfigūracija, /var kintantys duomenys (logai, www), /bin, /usr/bin programos, /tmp laikini, /root administratoriaus.",
+        "section":  "21. Serveriai, OS, paketai, web serveris",
+        "type":  "text",
+        "keywords":  [
+                         "šaknis",
+                         "home",
+                         "vartotojų",
+                         "etc"
+                     ]
+    },
+    {
+        "q":  "Kaip Linux administruoti vartotojus ir grupes?",
+        "a":  "useradd/adduser, passwd, groupadd, usermod -aG grupe vartotojas, userdel; teisės – chmod, savininkas – chown.",
+        "section":  "21. Serveriai, OS, paketai, web serveris",
+        "type":  "text",
+        "keywords":  [
+                         "useradd",
+                         "adduser",
+                         "passwd",
+                         "groupadd"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia teisės chmod 755?",
+        "a":  "Savininkas – rwx (7), grupė – r-x (5), kiti – r-x (5).",
+        "section":  "21. Serveriai, OS, paketai, web serveris",
+        "type":  "choice",
+        "keywords":  [
+                         "savininkas",
+                         "rwx",
+                         "grupė",
+                         "kiti"
+                     ]
+    },
+    {
+        "q":  "Kas yra paketų valdymo sistema ir repozitorija?",
+        "a":  "Įrankis programoms diegti, atnaujinti, šalinti kartu su priklausomybėmis (apt, yum/dnf, npm). Repozitorija – paketų saugykla, iš kurios jie siunčiami; papildomos pridedamos į /etc/apt/sources.list.d/ ar /etc/yum.repos.d/.",
+        "section":  "21. Serveriai, OS, paketai, web serveris",
+        "type":  "text",
+        "keywords":  [
+                         "įrankis",
+                         "programoms",
+                         "diegti",
+                         "atnaujinti"
+                     ]
+    },
+    {
+        "q":  "Kas yra web serveris ir pavyzdžiai?",
+        "a":  "Programa, priimanti HTTP užklausas ir grąžinanti failus ar dinaminį turinį: Apache, Nginx, IIS.",
+        "section":  "21. Serveriai, OS, paketai, web serveris",
+        "type":  "text",
+        "keywords":  [
+                         "programa",
+                         "priimanti",
+                         "http",
+                         "užklausas"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi statinio ir dinaminio tinklapio viešinimas?",
+        "a":  "Statinis – serveris tiesiog grąžina failus (HTML, CSS, JS). Dinaminis – turinys generuojamas užklausos metu programos (Node, PHP), dažnai per reverse proxy.",
+        "section":  "21. Serveriai, OS, paketai, web serveris",
+        "type":  "choice",
+        "keywords":  [
+                         "statinis",
+                         "serveris",
+                         "tiesiog",
+                         "grąžina"
+                     ]
+    },
+    {
+        "q":  "Kaip apsaugoti web serverį?",
+        "a":  "HTTPS (SSL/TLS sertifikatas), ugniasienė, atnaujinimai, minimalios teisės, katalogų sąrašo išjungimas, saugumo antraštės, prieigos ribojimas.",
+        "section":  "21. Serveriai, OS, paketai, web serveris",
+        "type":  "text",
+        "keywords":  [
+                         "https",
+                         "ssl",
+                         "tls",
+                         "sertifikatas"
+                     ]
+    },
+    {
+        "q":  "Kas yra Scrum?",
+        "a":  "Agile karkasas, kai produktas kuriamas trumpomis fiksuoto ilgio iteracijomis (sprintais, 1–4 sav.), nuolat gaunant grįžtamąjį ryšį.",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "text",
+        "keywords":  [
+                         "agile",
+                         "karkasas",
+                         "kai",
+                         "produktas"
+                     ]
+    },
+    {
+        "q":  "Kokie Scrum vaidmenys?",
+        "a":  "Product Owner (atsakingas už produkto vertę ir backlog prioritetus), Scrum Master (padeda taikyti Scrum, šalina kliūtis), Developers (kūrimo komanda, savarankiškai organizuojasi).",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "choice",
+        "keywords":  [
+                         "product",
+                         "owner",
+                         "atsakingas",
+                         "produkto"
+                     ]
+    },
+    {
+        "q":  "Kokie Scrum įvykiai?",
+        "a":  "Sprintas, Sprint Planning, Daily Scrum (iki 15 min.), Sprint Review (demonstracija), Sprint Retrospective (proceso gerinimas). Taip pat backlog refinement (grooming).",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "text",
+        "keywords":  [
+                         "sprintas",
+                         "sprint",
+                         "planning",
+                         "daily"
+                     ]
+    },
+    {
+        "q":  "Kokie Scrum artefaktai?",
+        "a":  "Product Backlog, Sprint Backlog, Increment (veikiantis produkto prieaugis).",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "text",
+        "keywords":  [
+                         "product",
+                         "backlog",
+                         "sprint",
+                         "increment"
+                     ]
+    },
+    {
+        "q":  "Kokius tris klausimus tradiciškai aptaria Daily Scrum?",
+        "a":  "Ką padariau vakar? Ką darysiu šiandien? Kokios kliūtys trukdo?",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "choice",
+        "keywords":  [
+                         "padariau",
+                         "vakar",
+                         "darysiu",
+                         "šiandien"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi Sprint Review ir Retrospective?",
+        "a":  "Review – parodomas sukurtas rezultatas suinteresuotiems ir gaunamas grįžtamasis ryšys apie produktą. Retrospective – komanda aptaria savo darbo procesą ir kaip jį pagerinti.",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "text",
+        "keywords":  [
+                         "review",
+                         "parodomas",
+                         "sukurtas",
+                         "rezultatas"
+                     ]
+    },
+    {
+        "q":  "Kas yra pasakojimo taškai (story points) ir planavimo pokeris?",
+        "a":  "Story points – santykinis užduoties sudėtingumo/apimties įvertis (dažnai Fibonačio seka 1, 2, 3, 5, 8, 13). Planavimo pokeris – komandos nariai vienu metu atverčia kortas su įverčiu ir aptaria skirtumus, kol sutaria.",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "text",
+        "keywords":  [
+                         "story",
+                         "points",
+                         "santykinis",
+                         "užduoties"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi idealios ir realios darbo valandos?",
+        "a":  "Idealios – laikas, jei dirbtum be trukdžių; realios – su susirinkimais, pertraukomis, trukdžiais (paprastai ilgesnės).",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "choice",
+        "keywords":  [
+                         "idealios",
+                         "laikas",
+                         "jei",
+                         "dirbtum"
+                     ]
+    },
+    {
+        "q":  "Kas yra komandos greitis (velocity) ir kaip jis skaičiuojamas?",
+        "a":  "Per sprintą užbaigtų story points suma. Pvz., trijų sprintų 20, 24, 22 → vidutinis greitis 22; naudojamas planuoti, kiek telpa į kitą sprintą.",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "text",
+        "keywords":  [
+                         "per",
+                         "sprintą",
+                         "užbaigtų",
+                         "story"
+                     ]
+    },
+    {
+        "q":  "Kas yra burndown diagrama?",
+        "a":  "Grafikas, rodantis likusių darbų apimtį laike; leidžia sekti, ar komanda spės baigti sprintą (projekto dinamika).",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "text",
+        "keywords":  [
+                         "grafikas",
+                         "rodantis",
+                         "likusių",
+                         "darbų"
+                     ]
+    },
+    {
+        "q":  "Kokie pagrindiniai programinės įrangos kūrimo etapai?",
+        "a":  "Reikalavimų analizė → projektavimas → programavimas → testavimas → diegimas → priežiūra.",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "choice",
+        "keywords":  [
+                         "reikalavimų",
+                         "analizė",
+                         "projektavimas",
+                         "programavimas"
+                     ]
+    },
+    {
+        "q":  "Kas yra Jira ir kokie veiksmai ten atliekami?",
+        "a":  "Komandinio darbų planavimo sistema: kuriamos užduotys (issues), priskiriamos vartotojams, nustatoma apimtis, registruojamas sunaudotas ir likęs laikas (worklog), rašomi komentarai, peržiūrimi susieti kodo pakeitimai, valdoma būsena (To Do → In Progress → Done), ieškoma (JQL).",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "text",
+        "keywords":  [
+                         "komandinio",
+                         "darbų",
+                         "planavimo",
+                         "sistema"
+                     ]
+    },
+    {
+        "q":  "Kokie pagrindiniai IDE funkcionalumai?",
+        "a":  "Kodo redaktorius su sintaksės paryškinimu ir automatiniu užbaigimu, derinimo įrankiai, integruotas terminalas, Git integracija, plėtiniai (ESLint, Prettier). Pvz., VS Code, WebStorm.",
+        "section":  "22. Scrum ir projekto valdymas",
+        "type":  "text",
+        "keywords":  [
+                         "kodo",
+                         "redaktorius",
+                         "sintaksės",
+                         "paryškinimu"
+                     ]
+    },
+    {
+        "q":  "Kas yra TDD ir koks jo ciklas?",
+        "a":  "Test Driven Development – pirmiau rašomas testas, paskui kodas. Ciklas Red → Green → Refactor: parašyti nepraeinantį testą, parašyti minimalų kodą, kad praeitų, pertvarkyti kodą.",
+        "section":  "23. TDD ir BDD",
+        "type":  "choice",
+        "keywords":  [
+                         "test",
+                         "driven",
+                         "development",
+                         "pirmiau"
+                     ]
+    },
+    {
+        "q":  "Kokie TDD privalumai ir trūkumai?",
+        "a":  "Privalumai: mažiau klaidų, geresnis dizainas, saugus refaktorinimas, testai kaip dokumentacija. Trūkumai: lėtesnė pradžia, reikia įgūdžių, testų priežiūros kaštai, sunku taikyti UI.",
+        "section":  "23. TDD ir BDD",
+        "type":  "text",
+        "keywords":  [
+                         "privalumai",
+                         "mažiau",
+                         "klaidų",
+                         "geresnis"
+                     ]
+    },
+    {
+        "q":  "Kas yra BDD?",
+        "a":  "Behavior Driven Development – TDD plėtinys, kai testai rašomi apie sistemos elgseną vartotojo požiūriu verslui suprantama kalba (Gherkin), bendradarbiaujant su srities ekspertais.",
+        "section":  "23. TDD ir BDD",
+        "type":  "text",
+        "keywords":  [
+                         "behavior",
+                         "driven",
+                         "development",
+                         "tdd"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi TDD ir BDD?",
+        "a":  "TDD orientuotas į kodo vienetų teisingumą (programuotojo požiūris, techniniai testai); BDD – į elgseną ir verslo reikalavimus (vartotojo požiūris, scenarijai natūralia kalba).",
+        "section":  "23. TDD ir BDD",
+        "type":  "choice",
+        "keywords":  [
+                         "tdd",
+                         "orientuotas",
+                         "kodo",
+                         "vienetų"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia Given / When / Then?",
+        "a":  "Given – pradinė būsena (kontekstas), When – veiksmas/įvykis, Then – laukiamas rezultatas. Pvz., „Duota, kad krepšelis tuščias, kai pridedu prekę, tada krepšelyje 1 prekė.“",
+        "section":  "23. TDD ir BDD",
+        "type":  "text",
+        "keywords":  [
+                         "given",
+                         "pradinė",
+                         "būsena",
+                         "kontekstas"
+                     ]
+    },
+    {
+        "q":  "Kas yra specifikavimas pagal pavyzdžius?",
+        "a":  "Reikalavimai aprašomi konkrečiais pavyzdžiais (įvestis → laukiamas rezultatas), kurie tampa automatiniais priėmimo testais.",
+        "section":  "23. TDD ir BDD",
+        "type":  "text",
+        "keywords":  [
+                         "reikalavimai",
+                         "aprašomi",
+                         "konkrečiais",
+                         "pavyzdžiais"
+                     ]
+    },
+    {
+        "q":  "Kas yra priėmimo testas?",
+        "a":  "Testas, tikrinantis, ar sistema atitinka vartotojo pasakojimo priėmimo kriterijus – ar funkcija priimtina užsakovui.",
+        "section":  "23. TDD ir BDD",
+        "type":  "choice",
+        "keywords":  [
+                         "testas",
+                         "tikrinantis",
+                         "sistema",
+                         "atitinka"
+                     ]
+    },
+    {
+        "q":  "Kas yra ribinių reikšmių analizė ir lygiaverčių klasių skaidymas?",
+        "a":  "Parametrų reikšmės skaidomos į rėžius (klases), kuriuose programa elgiasi vienodai, ir testuojama po reikšmę iš kiekvienos klasės bei kertiniai taškai (ribos). Pvz., amžius 18–65: testuoti 17, 18, 65, 66.",
+        "section":  "23. TDD ir BDD",
+        "type":  "text",
+        "keywords":  [
+                         "parametrų",
+                         "reikšmės",
+                         "skaidomos",
+                         "rėžius"
+                     ]
+    },
+    {
+        "q":  "Kokie JsUnit / xUnit karkasų elementai?",
+        "a":  "Test case / test suite, setUp ir tearDown (paruošimas ir išvalymas prieš/po testo), tvirtinimai (assertEquals, assertTrue), anotacijos/žymės testams, testų paleidiklis ir rezultatų ataskaita.",
+        "section":  "23. TDD ir BDD",
+        "type":  "text",
+        "keywords":  [
+                         "test",
+                         "case",
+                         "suite",
+                         "setup"
+                     ]
+    },
+    {
+        "q":  "Kas yra GraphQL?",
+        "a":  "API užklausų kalba ir vykdymo aplinka (sukurta Facebook, 2015 m. atvirai paskelbta): klientas pats nurodo, kokių duomenų jam reikia.",
+        "section":  "24. GraphQL ir Apollo",
+        "type":  "choice",
+        "keywords":  [
+                         "api",
+                         "užklausų",
+                         "kalba",
+                         "vykdymo"
+                     ]
+    },
+    {
+        "q":  "Kokie GraphQL pranašumai prieš REST?",
+        "a":  "Vienas endpoint\u0027as; klientas gauna tik reikiamus laukus (nėra over/under-fetching); keli resursai per vieną užklausą; griežta tipų sistema ir savidokumentacija (introspekcija).",
+        "section":  "24. GraphQL ir Apollo",
+        "type":  "text",
+        "keywords":  [
+                         "vienas",
+                         "endpoint",
+                         "klientas",
+                         "gauna"
+                     ]
+    },
+    {
+        "q":  "Kokios trys GraphQL operacijų rūšys?",
+        "a":  "Query (duomenų skaitymas), Mutation (duomenų keitimas), Subscription (realaus laiko atnaujinimai).",
+        "section":  "24. GraphQL ir Apollo",
+        "type":  "text",
+        "keywords":  [
+                         "query",
+                         "duomenų",
+                         "skaitymas",
+                         "mutation"
+                     ]
+    },
+    {
+        "q":  "Parašyk paprastą GraphQL užklausą.",
+        "a":  "query { gyvunas(id: 1) { vardas rusis } }",
+        "section":  "24. GraphQL ir Apollo",
+        "type":  "choice",
+        "keywords":  [
+                         "query",
+                         "gyvunas",
+                         "vardas",
+                         "rusis"
+                     ]
+    },
+    {
+        "q":  "Kas yra GraphQL schema ir tipų sistema?",
+        "a":  "Schema aprašo visus galimus tipus ir operacijas. Skaliariniai tipai: Int, Float, String, Boolean, ID; objektų tipai type Gyvunas { id: ID! vardas: String }; ! – privalomas, [Tipas] – sąrašas; specialūs Query ir Mutation tipai.",
+        "section":  "24. GraphQL ir Apollo",
+        "type":  "text",
+        "keywords":  [
+                         "schema",
+                         "aprašo",
+                         "visus",
+                         "galimus"
+                     ]
+    },
+    {
+        "q":  "Kas yra resolver (resolve funkcija)?",
+        "a":  "Funkcija, kuri grąžina konkretaus schemos lauko duomenis (pvz., iš DB). Argumentai: parent, args, context, info.",
+        "section":  "24. GraphQL ir Apollo",
+        "type":  "text",
+        "keywords":  [
+                         "funkcija",
+                         "kuri",
+                         "grąžina",
+                         "konkretaus"
+                     ]
+    },
+    {
+        "q":  "Kaip vyksta GraphQL validacija?",
+        "a":  "Prieš vykdant užklausa tikrinama pagal schemą: ar laukai egzistuoja, ar tinka argumentų tipai, ar privalomi laukai pateikti. Klaidinga užklausa nevykdoma.",
+        "section":  "24. GraphQL ir Apollo",
+        "type":  "choice",
+        "keywords":  [
+                         "prieš",
+                         "vykdant",
+                         "užklausa",
+                         "tikrinama"
+                     ]
+    },
+    {
+        "q":  "Kas yra Apollo?",
+        "a":  "GraphQL įrankių rinkinys: Apollo Server (GraphQL serveris Node\u0027e: typeDefs + resolvers) ir Apollo Client (kliento biblioteka su kešu, integracija su React).",
+        "section":  "24. GraphQL ir Apollo",
+        "type":  "text",
+        "keywords":  [
+                         "graphql",
+                         "įrankių",
+                         "rinkinys",
+                         "apollo"
+                     ]
+    },
+    {
+        "q":  "Kaip Apollo Client prijungiamas prie React?",
+        "a":  "Sukuriamas new ApolloClient({ uri, cache: new InMemoryCache() }) ir aplikacija apgaubiama \u003cApolloProvider client={client}\u003e.",
+        "section":  "24. GraphQL ir Apollo",
+        "type":  "text",
+        "keywords":  [
+                         "sukuriamas",
+                         "new",
+                         "apolloclient",
+                         "uri"
+                     ]
+    },
+    {
+        "q":  "Kaip React komponente vykdyti GraphQL užklausą ir mutaciją?",
+        "a":  "const { loading, error, data } = useQuery(GET_GYVUNAI); ir const [prideti] = useMutation(ADD_GYVUNAS); (senesnėse versijose – \u003cQuery\u003e ir \u003cMutation\u003e komponentai). Užklausos aprašomos su gql`...`.",
+        "section":  "24. GraphQL ir Apollo",
+        "type":  "choice",
+        "keywords":  [
+                         "const",
+                         "loading",
+                         "error",
+                         "data"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi CHAR ir VARCHAR?",
+        "a":  "CHAR(n) – fiksuoto ilgio (papildoma tarpais), tinka vienodo ilgio reikšmėms (pvz., šalies kodas). VARCHAR(n) – kintamo ilgio, užima tik tiek, kiek reikia (+1–2 baitai ilgiui).",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "char",
+                         "fiksuoto",
+                         "ilgio",
+                         "papildoma"
+                     ]
+    },
+    {
+        "q":  "Kokie dažniausi MySQL duomenų tipai?",
+        "a":  "Skaičiai: INT, BIGINT, DECIMAL(p,s) (pinigams), FLOAT/DOUBLE. Tekstas: CHAR, VARCHAR, TEXT. Data: DATE, TIME, DATETIME, TIMESTAMP. Kiti: BOOLEAN (TINYINT(1)), ENUM, JSON, BLOB.",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "skaičiai",
+                         "int",
+                         "bigint",
+                         "decimal"
+                     ]
+    },
+    {
+        "q":  "Kodėl pinigų sumoms naudojamas DECIMAL, o ne FLOAT?",
+        "a":  "FLOAT saugo apytiksliai (dvejetainės trupmenos), atsiranda apvalinimo klaidų; DECIMAL saugo tiksliai.",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "float",
+                         "saugo",
+                         "apytiksliai",
+                         "dvejetainės"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi DELETE, TRUNCATE ir DROP?",
+        "a":  "DELETE – trina eilutes (galima su WHERE, galima atšaukti transakcijoje). TRUNCATE – greitai išvalo visas eilutes, atstato AUTO_INCREMENT. DROP – ištrina visą lentelę kartu su struktūra.",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "delete",
+                         "trina",
+                         "eilutes",
+                         "galima"
+                     ]
+    },
+    {
+        "q":  "Ką daro LIKE ir kokie jo pakaitos simboliai?",
+        "a":  "Ieško pagal šabloną: % – bet kiek simbolių, _ – lygiai vienas. WHERE vardas LIKE \u0027Jon%\u0027.",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "ieško",
+                         "pagal",
+                         "šabloną",
+                         "bet"
+                     ]
+    },
+    {
+        "q":  "Kaip naudoti IN, BETWEEN ir IS NULL?",
+        "a":  "WHERE id IN (1, 2, 3); WHERE amzius BETWEEN 18 AND 65 (imtinai); WHERE el_pastas IS NULL (ne = NULL!).",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "where",
+                         "amzius",
+                         "between",
+                         "and"
+                     ]
+    },
+    {
+        "q":  "Kaip apriboti rezultatų skaičių ir puslapiuoti?",
+        "a":  "SELECT * FROM t ORDER BY id LIMIT 10 OFFSET 20; – 10 įrašų, praleidus 20 (3 puslapis).",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "select",
+                         "from",
+                         "order",
+                         "limit"
+                     ]
+    },
+    {
+        "q":  "Kaip MySQL valdomos transakcijos?",
+        "a":  "START TRANSACTION; … COMMIT; (patvirtinti) arba ROLLBACK; (atšaukti). Pvz., pinigų pervedimas – nurašymas ir įskaitymas turi įvykti kartu.",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "start",
+                         "transaction",
+                         "commit",
+                         "patvirtinti"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi InnoDB ir MyISAM varikliai?",
+        "a":  "InnoDB (numatytasis) – palaiko transakcijas, išorinius raktus, eilutės lygio užraktus. MyISAM – senesnis, be transakcijų ir FK, lentelės lygio užraktai.",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "innodb",
+                         "numatytasis",
+                         "palaiko",
+                         "transakcijas"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia ON DELETE CASCADE?",
+        "a":  "Ištrynus tėvinį įrašą automatiškai ištrinami ir jį nurodantys vaikiniai įrašai. Alternatyvos: RESTRICT, SET NULL.",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "ištrynus",
+                         "tėvinį",
+                         "įrašą",
+                         "automatiškai"
+                     ]
+    },
+    {
+        "q":  "Kaip pakeisti esamos lentelės struktūrą?",
+        "a":  "ALTER TABLE gyvunai ADD COLUMN svoris DECIMAL(5,2);, MODIFY, DROP COLUMN, RENAME COLUMN.",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "alter",
+                         "table",
+                         "gyvunai",
+                         "add"
+                     ]
+    },
+    {
+        "q":  "Kas yra VIEW (rodinys)?",
+        "a":  "Išsaugota SELECT užklausa, naudojama kaip virtuali lentelė: CREATE VIEW aktyvus AS SELECT ... WHERE aktyvus = 1;",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "išsaugota",
+                         "select",
+                         "užklausa",
+                         "naudojama"
+                     ]
+    },
+    {
+        "q":  "Kaip sukurti MySQL vartotoją ir suteikti teises?",
+        "a":  "CREATE USER \u0027app\u0027@\u0027localhost\u0027 IDENTIFIED BY \u0027...\u0027;GRANT SELECT, INSERT ON db.* TO \u0027app\u0027@\u0027localhost\u0027; Atimti – REVOKE.",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "create",
+                         "user",
+                         "app",
+                         "localhost"
+                     ]
+    },
+    {
+        "q":  "Kaip padaryti ir atkurti MySQL atsarginę kopiją?",
+        "a":  "mysqldump -u root -p db \u003e kopija.sql; atkurti – mysql -u root -p db \u003c kopija.sql.",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "mysqldump",
+                         "root",
+                         "kopija",
+                         "sql"
+                     ]
+    },
+    {
+        "q":  "Kas yra subužklausa (subquery)?",
+        "a":  "SELECT kitame sakinyje: SELECT * FROM gyvunai WHERE rusis_id IN (SELECT id FROM rusys WHERE pavadinimas = \u0027Šuo\u0027);",
+        "section":  "25. MySQL (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "select",
+                         "kitame",
+                         "sakinyje",
+                         "from"
+                     ]
+    },
+    {
+        "q":  "Kas yra dokumentas ir kolekcija MongoDB?",
+        "a":  "Dokumentas – JSON tipo įrašas (laukai ir reikšmės); kolekcija – dokumentų grupė (analogas lentelei), dokumentai joje gali turėti skirtingą struktūrą.",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "dokumentas",
+                         "json",
+                         "tipo",
+                         "įrašas"
+                     ]
+    },
+    {
+        "q":  "Kas yra BSON?",
+        "a":  "Binary JSON – dvejetainis formatas, kuriuo MongoDB saugo dokumentus; palaiko papildomus tipus (Date, ObjectId, Decimal128, binariniai duomenys).",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "binary",
+                         "json",
+                         "dvejetainis",
+                         "formatas"
+                     ]
+    },
+    {
+        "q":  "Kas yra _id ir ObjectId?",
+        "a":  "_id – privalomas unikalus dokumento identifikatorius (pirminis raktas). Numatytai – ObjectId (12 baitų: laiko žyma + atsitiktinė dalis + skaitiklis).",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "privalomas",
+                         "unikalus",
+                         "dokumento",
+                         "identifikatorius"
+                     ]
+    },
+    {
+        "q":  "Kokie MongoDB palyginimo ir loginiai operatoriai?",
+        "a":  "$eq, $ne, $gt, $gte, $lt, $lte, $in, $nin; loginiai $and, $or, $not, $nor; $exists, $regex.",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "gte",
+                         "lte",
+                         "nin",
+                         "loginiai"
+                     ]
+    },
+    {
+        "q":  "Kokie atnaujinimo operatoriai?",
+        "a":  "$set (nustatyti), $unset (pašalinti lauką), $inc (padidinti), $push / $pull (į masyvą / iš masyvo), $addToSet.",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "set",
+                         "nustatyti",
+                         "unset",
+                         "pašalinti"
+                     ]
+    },
+    {
+        "q":  "Kas yra upsert?",
+        "a":  "Atnaujinimas su { upsert: true }: jei dokumentas randamas – atnaujinamas, jei ne – sukuriamas.",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "atnaujinimas",
+                         "upsert",
+                         "true",
+                         "jei"
+                     ]
+    },
+    {
+        "q":  "Kaip rikiuoti ir puslapiuoti MongoDB?",
+        "a":  "db.t.find().sort({ vardas: 1 }).skip(20).limit(10) (1 – didėjančiai, -1 – mažėjančiai).",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "find",
+                         "sort",
+                         "vardas",
+                         "skip"
+                     ]
+    },
+    {
+        "q":  "Kas yra agregavimo pipeline?",
+        "a":  "Duomenų apdorojimo etapų seka: $match (filtras), $group (grupavimas), $sort, $project (laukų atranka), $lookup (jungimas su kita kolekcija), $limit, $unwind.",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "duomenų",
+                         "apdorojimo",
+                         "etapų",
+                         "seka"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi įdėjimas (embedding) ir nuorodos (referencing)?",
+        "a":  "Embedding – susiję duomenys dedami į tą patį dokumentą (greitas skaitymas, tinka 1:mažai). Referencing – saugomas kito dokumento _id (tinka 1:daug, N:M, dažnai keičiamiems duomenims).",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "embedding",
+                         "susiję",
+                         "duomenys",
+                         "dedami"
+                     ]
+    },
+    {
+        "q":  "Ką daro Mongoose populate()?",
+        "a":  "Pakeičia nuorodą (ObjectId) tikru susietu dokumentu iš kitos kolekcijos – panašiai kaip JOIN.",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "pakeičia",
+                         "nuorodą",
+                         "objectid",
+                         "tikru"
+                     ]
+    },
+    {
+        "q":  "Kaip sukurti indeksą MongoDB?",
+        "a":  "db.gyvunai.createIndex({ vardas: 1 }); unikalus – { unique: true }. Užklausos planą rodo .explain().",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "gyvunai",
+                         "createindex",
+                         "vardas",
+                         "unikalus"
+                     ]
+    },
+    {
+        "q":  "Kas yra replica set ir sharding?",
+        "a":  "Replica set – kelios serverio kopijos (primary + secondary) patikimumui ir atsarginiam veikimui. Sharding – duomenų skaidymas per kelis serverius pagal shard raktą (horizontalus mastelis).",
+        "section":  "26. MongoDB (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "replica",
+                         "set",
+                         "kelios",
+                         "serverio"
+                     ]
+    },
+    {
+        "q":  "Kaip GraphQL perduodami kintamieji (variables)?",
+        "a":  "query Gauti($id: ID!) { gyvunas(id: $id) { vardas } }, o reikšmės siunčiamos atskirai JSON objektu { \"id\": \"5\" }.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "query",
+                         "gauti",
+                         "gyvunas",
+                         "vardas"
+                     ]
+    },
+    {
+        "q":  "Kas yra fragmentas?",
+        "a":  "Pakartotinai naudojamas laukų rinkinys: fragment Info on Gyvunas { vardas rusis }, naudojamas ...Info.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "pakartotinai",
+                         "naudojamas",
+                         "laukų",
+                         "rinkinys"
+                     ]
+    },
+    {
+        "q":  "Kas yra alias?",
+        "a":  "Lauko pervadinimas rezultate, leidžiantis tą patį lauką gauti kelis kartus su skirtingais argumentais: pirmas: gyvunas(id: 1) { vardas } antras: gyvunas(id: 2) { vardas }.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "lauko",
+                         "pervadinimas",
+                         "rezultate",
+                         "leidžiantis"
+                     ]
+    },
+    {
+        "q":  "Kas yra input tipas?",
+        "a":  "Specialus tipas argumentams (dažniausiai mutacijoms): input GyvunasInput { vardas: String! rusis: String } ir addGyvunas(data: GyvunasInput!): Gyvunas.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "specialus",
+                         "tipas",
+                         "argumentams",
+                         "dažniausiai"
+                     ]
+    },
+    {
+        "q":  "Kas yra enum, interface ir union GraphQL?",
+        "a":  "Enum – leidžiamų reikšmių sąrašas (enum Busena { LAISVAS PRIGLAUSTAS }). Interface – bendri laukai, kuriuos tipai įgyvendina. Union – reikšmė gali būti vienas iš kelių tipų.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "enum",
+                         "leidžiamų",
+                         "reikšmių",
+                         "sąrašas"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia ! ir [String!]!?",
+        "a":  "! – laukas negali būti null. [String!]! – sąrašas privalomas ir jo elementai negali būti null.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "laukas",
+                         "negali",
+                         "būti",
+                         "null"
+                     ]
+    },
+    {
+        "q":  "Kaip GraphQL grąžina klaidas?",
+        "a":  "Atsakymas paprastai su HTTP 200, o JSON\u0027e yra data ir errors masyvas su klaidų pranešimais ir kelio (path) informacija; galimas dalinis rezultatas.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "atsakymas",
+                         "paprastai",
+                         "http",
+                         "200"
+                     ]
+    },
+    {
+        "q":  "Kas yra N+1 problema ir kaip ją spręsti?",
+        "a":  "Kai sąrašui gauti daroma 1 užklausa, o kiekvieno elemento susietam laukui – dar N užklausų į DB. Sprendžiama DataLoader (grupavimas ir kešavimas) arba JOIN.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "kai",
+                         "sąrašui",
+                         "gauti",
+                         "daroma"
+                     ]
+    },
+    {
+        "q":  "Kas yra introspekcija?",
+        "a":  "Galimybė užklausti pačią schemą (__schema, __type) – tuo remiasi įrankiai (GraphiQL, Apollo Sandbox) automatiniam užbaigimui ir dokumentacijai. Produkcijoje dažnai išjungiama.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "galimybė",
+                         "užklausti",
+                         "pačią",
+                         "schemą"
+                     ]
+    },
+    {
+        "q":  "Kokiu HTTP metodu ir kur siunčiamos GraphQL užklausos?",
+        "a":  "Dažniausiai POST į vieną endpoint\u0027ą (pvz., /graphql) su JSON kūnu { query, variables, operationName }.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "dažniausiai",
+                         "post",
+                         "vieną",
+                         "endpoint"
+                     ]
+    },
+    {
+        "q":  "Kaip Apollo Client kešuoja duomenis?",
+        "a":  "InMemoryCache normalizuoja objektus pagal __typename + id; po mutacijos kešas atnaujinamas automatiškai arba per refetchQueries / update. fetchPolicy nustato, ar imti iš kešo ar tinklo.",
+        "section":  "27. GraphQL (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "inmemorycache",
+                         "normalizuoja",
+                         "objektus",
+                         "pagal"
+                     ]
+    },
+    {
+        "q":  "Kam reikalinga \u003cmeta name=\"viewport\"\u003e?",
+        "a":  "width=device-width, initial-scale=1 nurodo mobiliajai naršyklei puslapio plotį prilyginti ekrano pločiui – be jos responsyvus dizainas telefone neveikia.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "width",
+                         "device",
+                         "initial",
+                         "scale"
+                     ]
+    },
+    {
+        "q":  "Kam reikalingas alt atributas?",
+        "a":  "Alternatyvus paveikslėlio tekstas: perskaitomas ekrano skaitytuvų, rodomas neužkrovus paveikslėlio, svarbus SEO. Dekoratyviems – alt=\"\".",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "alternatyvus",
+                         "paveikslėlio",
+                         "tekstas",
+                         "perskaitomas"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi px, em, rem, %, vw/vh?",
+        "a":  "px – absoliutus; em – santykinis su tėvo šrifto dydžiu; rem – su šakninio (html) šrifto dydžiu; % – su tėvo matmeniu; vw/vh – 1% naršyklės lango pločio/aukščio.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "absoliutus",
+                         "santykinis",
+                         "tėvo",
+                         "šrifto"
+                     ]
+    },
+    {
+        "q":  "Kokios position reikšmės?",
+        "a":  "static (numatyta), relative (poslinkis nuo savo vietos), absolute (nuo artimiausio pozicionuoto tėvo), fixed (nuo lango, nejuda slenkant), sticky (prilimpa pasiekus ribą).",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "static",
+                         "numatyta",
+                         "relative",
+                         "poslinkis"
+                     ]
+    },
+    {
+        "q":  "Kas yra z-index ir kada jis veikia?",
+        "a":  "Nusako elementų sluoksnių eilę (didesnis – viršuje). Veikia pozicionuotiems elementams (ne static) ir flex/grid vaikams.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "nusako",
+                         "elementų",
+                         "sluoksnių",
+                         "eilę"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi display: none ir visibility: hidden?",
+        "a":  "display: none pašalina elementą iš maketo (neužima vietos); visibility: hidden paslepia, bet vieta lieka. opacity: 0 – nematomas, bet vis dar spaudžiamas.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "display",
+                         "none",
+                         "pašalina",
+                         "elementą"
+                     ]
+    },
+    {
+        "q":  "Kaip centruoti elementą horizontaliai ir vertikaliai?",
+        "a":  "Tėvui: display: flex; justify-content: center; align-items: center; arba display: grid; place-items: center;",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "tėvui",
+                         "display",
+                         "flex",
+                         "justify"
+                     ]
+    },
+    {
+        "q":  "Kas yra CSS kintamieji (custom properties)?",
+        "a":  ":root { --pagrindine: #2a6; } ir naudojama color: var(--pagrindine);. Paveldimi, keičiami JS ir media užklausose.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "root",
+                         "pagrindine",
+                         "2a6",
+                         "naudojama"
+                     ]
+    },
+    {
+        "q":  "Kokie naudingi HTML5 input tipai?",
+        "a":  "email, password, number, tel, url, date, time, color, range, checkbox, radio, file, search. Validacijos atributai: required, min, max, pattern, maxlength.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "email",
+                         "password",
+                         "number",
+                         "tel"
+                     ]
+    },
+    {
+        "q":  "Kas yra data-* atributai?",
+        "a":  "Savi atributai papildomiems duomenims saugoti: \u003cdiv data-id=\"5\"\u003e, JS pasiekiami el.dataset.id.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "savi",
+                         "atributai",
+                         "papildomiems",
+                         "duomenims"
+                     ]
+    },
+    {
+        "q":  "Kas yra ARIA ir kada ją naudoti?",
+        "a":  "Atributai prieinamumui (role, aria-label, aria-hidden, aria-expanded), kai semantinių HTML žymių nepakanka. Pirma taisyklė – jei įmanoma, naudoti semantinį HTML.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "atributai",
+                         "prieinamumui",
+                         "role",
+                         "aria"
+                     ]
+    },
+    {
+        "q":  "Kaip teisingai naudoti antraštes h1–h6?",
+        "a":  "Vienas h1 puslapio pagrindiniam pavadinimui, toliau hierarchiškai be šuolių (h2 → h3). Antraštės parenkamos pagal struktūrą, ne pagal šrifto dydį.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "vienas",
+                         "puslapio",
+                         "pagrindiniam",
+                         "pavadinimui"
+                     ]
+    },
+    {
+        "q":  "Kaip pateikti skirtingo dydžio paveikslėlius skirtingiems ekranams?",
+        "a":  "\u003cimg srcset=\"maz.jpg 480w, did.jpg 1200w\" sizes=\"(max-width: 600px) 480px, 1200px\"\u003e arba \u003cpicture\u003e su \u003csource media=\"...\"\u003e; loading=\"lazy\" atidėtam įkėlimui.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "choice",
+        "keywords":  [
+                         "img",
+                         "srcset",
+                         "maz",
+                         "jpg"
+                     ]
+    },
+    {
+        "q":  "Kas yra mobile-first požiūris?",
+        "a":  "Pirmiausia rašomi stiliai mažiems ekranams, o didesniems pridedami per @media (min-width: ...).",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "pirmiausia",
+                         "rašomi",
+                         "stiliai",
+                         "mažiems"
+                     ]
+    },
+    {
+        "q":  "Kas yra CSS reset / normalize?",
+        "a":  "Stilių rinkinys, suvienodinantis skirtingų naršyklių numatytuosius stilius (marginus, šriftus), kad puslapis atrodytų vienodai.",
+        "section":  "28. HTML / CSS (papildomai)",
+        "type":  "text",
+        "keywords":  [
+                         "stilių",
+                         "rinkinys",
+                         "suvienodinantis",
+                         "skirtingų"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi CSS transition ir animation?",
+        "a":  "Transition – sklandus perėjimas tarp dviejų būsenų, kai pasikeičia savybė (pvz., :hover). Animation – su @keyframes aprašyta daugiažingsnė animacija, gali vykti savaime, kartotis.",
+        "section":  "29. Animacijos",
+        "type":  "choice",
+        "keywords":  [
+                         "transition",
+                         "sklandus",
+                         "perėjimas",
+                         "tarp"
+                     ]
+    },
+    {
+        "q":  "Kokios transition savybės?",
+        "a":  "transition-property, transition-duration, transition-timing-function, transition-delay. Pvz., transition: transform 0.3s ease-in-out;",
+        "section":  "29. Animacijos",
+        "type":  "text",
+        "keywords":  [
+                         "transition",
+                         "property",
+                         "duration",
+                         "timing"
+                     ]
+    },
+    {
+        "q":  "Kaip aprašyti @keyframes animaciją?",
+        "a":  "@keyframes pulsas { from { transform: scale(1); } to { transform: scale(1.2); } } (arba procentais 0%, 50%, 100%) ir animation: pulsas 1s infinite alternate;",
+        "section":  "29. Animacijos",
+        "type":  "text",
+        "keywords":  [
+                         "keyframes",
+                         "pulsas",
+                         "from",
+                         "transform"
+                     ]
+    },
+    {
+        "q":  "Kokios animation savybės?",
+        "a":  "animation-name, -duration, -timing-function, -delay, -iteration-count, -direction, -fill-mode, -play-state.",
+        "section":  "29. Animacijos",
+        "type":  "choice",
+        "keywords":  [
+                         "animation",
+                         "name",
+                         "duration",
+                         "timing"
+                     ]
+    },
+    {
+        "q":  "Kas yra easing (timing) funkcijos?",
+        "a":  "Greičio kitimas animacijos metu: linear, ease, ease-in, ease-out, ease-in-out, cubic-bezier(...), steps(n).",
+        "section":  "29. Animacijos",
+        "type":  "text",
+        "keywords":  [
+                         "greičio",
+                         "kitimas",
+                         "animacijos",
+                         "metu"
+                     ]
+    },
+    {
+        "q":  "Ką daro animation-fill-mode: forwards?",
+        "a":  "Pasibaigus animacijai elementas lieka paskutinio kadro būsenoje (o ne grįžta į pradinę).",
+        "section":  "29. Animacijos",
+        "type":  "text",
+        "keywords":  [
+                         "pasibaigus",
+                         "animacijai",
+                         "elementas",
+                         "lieka"
+                     ]
+    },
+    {
+        "q":  "Kurias savybes animuoti efektyviausia ir kodėl?",
+        "a":  "transform ir opacity – jas naršyklė apdoroja kompozicijos etape (GPU), be maketo perskaičiavimo. Animuojant width, top, margin vyksta reflow ir animacija stringa.",
+        "section":  "29. Animacijos",
+        "type":  "choice",
+        "keywords":  [
+                         "transform",
+                         "opacity",
+                         "jas",
+                         "naršyklė"
+                     ]
+    },
+    {
+        "q":  "Kokios transform funkcijos?",
+        "a":  "translate(x, y), rotate(deg), scale(n), skew(deg), 3D – rotateY, translateZ, perspective.",
+        "section":  "29. Animacijos",
+        "type":  "text",
+        "keywords":  [
+                         "translate",
+                         "rotate",
+                         "deg",
+                         "scale"
+                     ]
+    },
+    {
+        "q":  "Kas yra requestAnimationFrame?",
+        "a":  "JS metodas, iškviečiantis funkciją prieš kitą ekrano perpiešimą (~60 k/s), sinchronizuotas su ekranu ir sustabdomas neaktyviame skirtuke – geriau nei setInterval animacijoms.",
+        "section":  "29. Animacijos",
+        "type":  "text",
+        "keywords":  [
+                         "metodas",
+                         "iškviečiantis",
+                         "funkciją",
+                         "prieš"
+                     ]
+    },
+    {
+        "q":  "Kaip paleisti animaciją JavaScript\u0027u?",
+        "a":  "Pridėti/nuimti klasę (classList.add(\u0027animuoti\u0027)), Web Animations API el.animate([{opacity: 0}, {opacity: 1}], { duration: 500 }) arba requestAnimationFrame. Pabaigą galima gaudyti animationend / transitionend įvykiais.",
+        "section":  "29. Animacijos",
+        "type":  "choice",
+        "keywords":  [
+                         "pridėti",
+                         "nuimti",
+                         "klasę",
+                         "classlist"
+                     ]
+    },
+    {
+        "q":  "Kas yra prefers-reduced-motion?",
+        "a":  "Media užklausa, aptinkanti, kad vartotojas OS nustatymuose prašo mažiau judesio – tada animacijas reikia sumažinti ar išjungti (prieinamumas).",
+        "section":  "29. Animacijos",
+        "type":  "text",
+        "keywords":  [
+                         "media",
+                         "užklausa",
+                         "aptinkanti",
+                         "kad"
+                     ]
+    },
+    {
+        "q":  "Kas yra will-change?",
+        "a":  "Užuomina naršyklei, kad savybė keisis (will-change: transform), kad iš anksto paruoštų atskirą sluoksnį. Naudoti saikingai – eikvoja atmintį.",
+        "section":  "29. Animacijos",
+        "type":  "text",
+        "keywords":  [
+                         "užuomina",
+                         "naršyklei",
+                         "kad",
+                         "savybė"
+                     ]
+    },
+    {
+        "q":  "Kaip React kuriamos animacijos?",
+        "a":  "CSS klasėmis pagal state, bibliotekomis Framer Motion, React Spring, React Transition Group (įėjimo/išėjimo animacijos).",
+        "section":  "29. Animacijos",
+        "type":  "choice",
+        "keywords":  [
+                         "css",
+                         "klasėmis",
+                         "pagal",
+                         "state"
+                     ]
+    },
+    {
+        "q":  "Kuo Python skiriasi nuo JavaScript sintaksės?",
+        "a":  "Blokai žymimi įtrauka (ne {}), nėra kabliataškių, def vietoj function, True/False/None, loginiai and/or/not, elif.",
+        "section":  "32. Python",
+        "type":  "text",
+        "keywords":  [
+                         "blokai",
+                         "žymimi",
+                         "įtrauka",
+                         "nėra"
+                     ]
+    },
+    {
+        "q":  "Kokie pagrindiniai Python duomenų tipai?",
+        "a":  "int, float, str, bool, None; kolekcijos list (sąrašas), tuple (kortežas), dict (žodynas), set (aibė).",
+        "section":  "32. Python",
+        "type":  "text",
+        "keywords":  [
+                         "int",
+                         "float",
+                         "str",
+                         "bool"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi list ir tuple?",
+        "a":  "list – keičiamas ([1, 2]); tuple – nekeičiamas ((1, 2)), greitesnis, gali būti dict raktas.",
+        "section":  "32. Python",
+        "type":  "choice",
+        "keywords":  [
+                         "list",
+                         "keičiamas",
+                         "tuple",
+                         "nekeičiamas"
+                     ]
+    },
+    {
+        "q":  "Kurie Python tipai keičiami (mutable), o kurie ne?",
+        "a":  "Keičiami: list, dict, set. Nekeičiami: int, float, str, tuple, frozenset, bool.",
+        "section":  "32. Python",
+        "type":  "text",
+        "keywords":  [
+                         "keičiami",
+                         "list",
+                         "dict",
+                         "set"
+                     ]
+    },
+    {
+        "q":  "Kaip Python aprašoma funkcija su numatytuoju parametru?",
+        "a":  "def sveikinti(vardas=\"Pasauli\"):    return f\"Labas, {vardas}!\"",
+        "section":  "32. Python",
+        "type":  "text",
+        "keywords":  [
+                         "def",
+                         "sveikinti",
+                         "vardas",
+                         "pasauli"
+                     ]
+    },
+    {
+        "q":  "Kas yra list comprehension?",
+        "a":  "Trumpas sąrašo kūrimas: [x * 2 for x in range(10) if x % 2 == 0].",
+        "section":  "32. Python",
+        "type":  "choice",
+        "keywords":  [
+                         "trumpas",
+                         "sąrašo",
+                         "kūrimas",
+                         "for"
+                     ]
+    },
+    {
+        "q":  "Ką grąžina range(2, 10, 3)?",
+        "a":  "2, 5, 8 (nuo 2 iki 10 neimtinai, žingsnis 3).",
+        "section":  "32. Python",
+        "type":  "text",
+        "keywords":  [
+                         "nuo",
+                         "iki",
+                         "neimtinai",
+                         "žingsnis"
+                     ]
+    },
+    {
+        "q":  "Kaip Python apdorojamos išimtys?",
+        "a":  "try: ... except ValueError as e: ... else: ... finally: ...; iškelti – raise.",
+        "section":  "32. Python",
+        "type":  "text",
+        "keywords":  [
+                         "try",
+                         "except",
+                         "valueerror",
+                         "else"
+                     ]
+    },
+    {
+        "q":  "Kaip Python aprašoma klasė?",
+        "a":  "class Suo(Gyvunas):    def __init__(self, vardas):        super().__init__()        self.vardas = vardasself – nuoroda į objektą (kaip JS this).",
+        "section":  "32. Python",
+        "type":  "choice",
+        "keywords":  [
+                         "class",
+                         "suo",
+                         "gyvunas",
+                         "def"
+                     ]
+    },
+    {
+        "q":  "Kuo skiriasi == ir is?",
+        "a":  "== lygina reikšmes, is – ar tai tas pats objektas atmintyje (naudojama x is None).",
+        "section":  "32. Python",
+        "type":  "text",
+        "keywords":  [
+                         "lygina",
+                         "reikšmes",
+                         "tai",
+                         "tas"
+                     ]
+    },
+    {
+        "q":  "Kas yra pip ir virtuali aplinka (venv)?",
+        "a":  "pip – Python paketų tvarkyklė (pip install requests, analogas npm). venv – izoliuota aplinka projekto paketams: python -m venv .venv. Priklausomybės – requirements.txt.",
+        "section":  "32. Python",
+        "type":  "text",
+        "keywords":  [
+                         "pip",
+                         "python",
+                         "paketų",
+                         "tvarkyklė"
+                     ]
+    },
+    {
+        "q":  "Kaip Python skaityti failą?",
+        "a":  "with open(\"failas.txt\", encoding=\"utf-8\") as f:    turinys = f.read()with automatiškai uždaro failą.",
+        "section":  "32. Python",
+        "type":  "choice",
+        "keywords":  [
+                         "with",
+                         "open",
+                         "failas",
+                         "txt"
+                     ]
+    },
+    {
+        "q":  "Kokie populiarūs Python web karkasai?",
+        "a":  "Django (pilnas, su ORM ir admin), Flask (minimalistinis, panašus į Express), FastAPI (greitas API kūrimas su tipais).",
+        "section":  "32. Python",
+        "type":  "text",
+        "keywords":  [
+                         "django",
+                         "pilnas",
+                         "orm",
+                         "admin"
+                     ]
+    },
+    {
+        "q":  "Ką reiškia if __name__ == \"__main__\":?",
+        "a":  "Kodas vykdomas tik paleidus failą tiesiogiai, bet ne jį importavus kaip modulį.",
+        "section":  "32. Python",
+        "type":  "text",
+        "keywords":  [
+                         "kodas",
+                         "vykdomas",
+                         "tik",
+                         "paleidus"
+                     ]
+    }
+]

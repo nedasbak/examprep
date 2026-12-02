@@ -8,8 +8,9 @@ Atidaryk `index.html` naršyklėje arba įkelk visą aplanką į Vercel kaip sta
 
 ## Funkcijos
 
-- 30 atsitiktinai parinktų klausimų kiekviename bandyme
+- 30 atsitiktinai parinktų klausimų kiekviename bandyme iš 317 programuotojo teorijos klausimų
 - pasirenkamų variantų ir įrašomi klausimai
 - atsakymų nerodo iki testo pabaigos
 - teisingi atsakymai žali, neteisingi raudoni
 - neriboti bandymai
+- viso puslapio vertimas į anglų kalbą per `English` mygtuką

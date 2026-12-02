@@ -12,24 +12,25 @@
   </head>
   <body>
     <main class="shell">
-      <header class="topbar"><a class="brand" href="#">Egzamino klausimai <span>(Exam questions)</span></a></header>
+      <header class="topbar"><a class="brand" href="#">Egzamino klausimai</a><button id="language-toggle" class="language-toggle">English</button><div id="google_translate_element" aria-hidden="true"></div></header>
 
       <section id="start-view" class="hero view">
-        <div class="start-panel"><h1>30 klausimų testas <small>(30-question test)</small></h1><p>Pasirenkami ir įrašomi atsakymai (multiple-choice and written answers). Teisingi atsakymai parodomi tik testo pabaigoje (correct answers are shown only at the end).</p><button id="start-btn" class="primary-btn">Pradėti (Start)</button></div>
+        <div class="start-panel"><h1>30 klausimų testas</h1><p>Pasirenkami ir įrašomi atsakymai. Teisingi atsakymai parodomi tik testo pabaigoje.</p><button id="start-btn" class="primary-btn">Pradėti</button></div>
       </section>
 
       <section id="quiz-view" class="quiz-view view hidden">
-        <div class="quiz-head"><div><p class="eyebrow">Testas (Test) <span id="attempt-label"></span></p><h2>Parodyk, ką išmokai. <small>(Show what you know.)</small></h2></div><div class="progress-wrap"><span id="progress-label">1 / 30</span><div class="progress"><span id="progress-bar"></span></div></div></div>
+        <div class="quiz-head"><div><p class="eyebrow">Testas <span id="attempt-label"></span></p><h2>Parodyk, ką išmokai.</h2></div><div class="progress-wrap"><span id="progress-label">1 / 30</span><div class="progress"><span id="progress-bar"></span></div></div></div>
         <form id="quiz-form"></form>
-        <div class="quiz-actions"><button id="finish-btn" class="primary-btn" type="button">Baigti testą (Finish) <span>→</span></button><button id="restart-btn" class="text-btn" type="button">Pradėti iš naujo (Restart)</button></div>
+        <div class="quiz-actions"><button id="finish-btn" class="primary-btn" type="button">Baigti testą <span>→</span></button><button id="restart-btn" class="text-btn" type="button">Pradėti iš naujo</button></div>
       </section>
 
       <section id="result-view" class="result-view view hidden">
-        <div class="result-summary"><p class="eyebrow">Testas baigtas (Test completed)</p><h2 id="result-title">Šaunuolis! (Well done!)</h2><p id="result-subtitle"></p><div class="score-ring"><strong id="score-value">0</strong><span>/ 30</span></div><button id="new-test-btn" class="primary-btn">Naujas testas (New test) <span>↺</span></button></div>
-        <div class="review"><div class="review-head"><h3>Atsakymų peržiūra (Answer review)</h3><span id="review-count"></span></div><div id="review-list"></div></div>
+        <div class="result-summary"><p class="eyebrow">Testas baigtas</p><h2 id="result-title">Šaunuolis!</h2><p id="result-subtitle"></p><div class="score-ring"><strong id="score-value">0</strong><span>/ 30</span></div><button id="new-test-btn" class="primary-btn">Naujas testas <span>↺</span></button></div>
+        <div class="review"><div class="review-head"><h3>Atsakymų peržiūra</h3><span id="review-count"></span></div><div id="review-list"></div></div>
       </section>
       <footer>Sudaryta pagal pateiktą egzamino klausimų sąrašą <span>•</span> Duomenys saugomi tik šiame įrenginyje</footer>
     </main>
     <script src="app.js"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
   </body>
 </html>
